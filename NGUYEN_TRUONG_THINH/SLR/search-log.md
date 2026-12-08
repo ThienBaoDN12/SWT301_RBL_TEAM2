@@ -91,3 +91,17 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 - IC-Y dùng mốc 2015 (đề xuất, chờ nhóm trưởng xác nhận); IC-P, IC-I, EC-O theo thẻ RQ của nhóm.
 - Kết quả: 80 bản ghi; INCLUDE 2; EXCLUDE 70 (IC-T 64, IC-P 3, EC-O 2, IC-Y 1); Unsure 8.
 - Chuyển sang vòng 2 (cần full-text): 10 bản ghi (2 INCLUDE + 8 Unsure).
+
+## 10. Bổ sung abstract cho 64 cuốn kỷ yếu (2026-12-08)
+
+- 23/64 cuốn: đoạn giới thiệu đầu cuốn (front matter) lấy trên trang của cuốn ở ACM DL, ghi rõ "[ACM proceedings front matter, not a paper abstract]".
+- 41/64 cuốn còn trống: đã kiểm tra nguồn thứ ba nhưng không có đoạn mô tả nào chính xác, nên để trống, không tự viết. Cụ thể:
+  - ACM DL: trang của 41 cuốn này không có front matter.
+  - Crossref: không có trường abstract cho 41 cuốn.
+  - DBLP: không lưu abstract.
+  - OpenAlex: có chữ cho 10/41 cuốn nhưng đều sai. 6 cuốn mang abstract của một bài lẻ khác (MODELS '26, ICSE '26, ICSE-NIER '24, SAC '23, RAID '23, CHI '23). 3 cuốn chỉ lặp lại tên cuốn hoặc ISBN (ACSAC '22, ARES '23, CPS-IoT Week '23). R040 ASIA CCS '26 mang lời chào của ASIACCS 2019 (Auckland), không phải bản 2026.
+- Lấy các bài bên trong cuốn (theo hướng dẫn của cô: cuốn kỷ yếu gồm nhiều bài, vào DOI của cuốn để lấy từng bài và abstract):
+  - Cách làm: DOI của bài trong cuốn ACM bắt đầu bằng DOI của cuốn (vd cuốn 10.1145/3644032 có bài 10.1145/3644032.3644443). Tìm trên OpenAlex với `filter=doi_starts_with:<DOI cuốn>.` và cùng search string (String A), rồi chỉ giữ bài có search string trong tiêu đề + abstract. Công cụ: SLR Metadata Collector 1.2.0, chạy 2026-12-08T08:26Z, có OpenAlex API key, 64 request.
+  - Kết quả: OpenAlex chỉ có 3 bài khớp search string (ở tiêu đề, abstract hoặc toàn văn), mỗi bài trong một cuốn: R024 ICSE '26, R047 ASE '22, R071 CCS '24. Cả 3 không có đủ 3 khối của search string trong tiêu đề + abstract nên không giữ. 61 cuốn còn lại không có bài nào khớp.
+  - Hai cuốn có DOI 10.5555 (R032 ICSE '23, R078 SC '22) không có trên Crossref; OpenAlex không trả bài nào theo tiền tố DOI này.
+  - Kết luận: không có bài mới nào từ bên trong 64 cuốn. `01_all_records.csv` và `02_after_screening_v1.csv` giữ nguyên 80 bản ghi; lần chạy lại cho cùng 80 kết quả ACM (xem kiểm chứng 4.3: 80 → 80, giống nhau).
