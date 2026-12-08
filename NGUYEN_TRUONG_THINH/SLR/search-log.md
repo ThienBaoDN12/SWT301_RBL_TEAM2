@@ -26,6 +26,7 @@
 - **Sau khi bỏ trùng: 80 bản ghi**
 - Kiểm 1 phút (ô trống sau bỏ trùng): doi 0, abstract 64, year 0. Cột abstract trống quá nửa: cần lấy abstract từ OpenAlex/Semantic Scholar theo DOI.
 - Ghi chú (người làm): 64 ô abstract trống đều là cả cuốn kỷ yếu (không phải bài báo, không có abstract); 16/16 bài báo đều có abstract. Các cuốn này bị loại ở vòng 1 theo IC-T.
+- Bổ sung 2026-12-08 (theo yêu cầu điền đủ abstract): mở trang của từng cuốn kỷ yếu trên ACM DL (`https://dl.acm.org/doi/proceedings/<DOI>`) và lấy đoạn mô tả đầu cuốn (front matter, thường là lời chào mừng của ban tổ chức). Lấy được 23/64 cuốn; 41 cuốn trang ACM không có đoạn mô tả nên vẫn để trống. Các đoạn này được ghép theo DOI, giữ nguyên record_id và quyết định vòng 1, và có tiền tố `[ACM proceedings front matter, not a paper abstract]` trong cột abstract vì đây KHÔNG phải abstract của một bài báo. Sau bổ sung: abstract trống 41/80 (đều là cuốn kỷ yếu), 16/16 bài báo có abstract.
 - Quy tắc bỏ trùng: khoá chính là DOI (đã bỏ tiền tố https://doi.org/, viết thường); bản ghi không có DOI thì so tiêu đề đã chuẩn hoá (chữ thường, bỏ dấu câu, gộp khoảng trắng). Giữ bản xuất hiện trước theo thứ tự chạy nguồn; trường trống được bổ sung từ bản trùng.
 - Bổ sung abstract: 2/3 bản ghi thiếu abstract (có DOI) đã được bổ sung từ OpenAlex.
 - Tìm abstract theo tiêu đề: 1 bản ghi cần tìm; tìm được 1 (OpenAlex 0, Semantic Scholar 1); không tìm thấy 0; lỗi 0.
