@@ -1,0 +1,675 @@
+record_id,database,source,title,year,doi,abstract,authors,venue,url,query,retrieved_date,seed
+R001,Scholar,search,Black-Box Mutation Testing of Web APIs,2026,10.1145/3861082,,"L Xu, JC Alonso, A Martin-Lopez, AB Sánchez…",ACM Transactions on …,https://dl.acm.org/doi/abs/10.1145/3861082,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.062Z,
+R002,Scholar,search,Evaluation of the t-wise Approach for Testing REST APIs,2020,,,D Vosta,,https://www.diva-portal.org/smash/record.jsf?pid=diva2:1508205,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.062Z,
+R003,Scholar,search,Assessing black-box test case generation techniques for microservices,2022,10.1007/978-3-031-14179-9_4,,"L Giamattei, A Guerriero, R Pietrantuono…",… Conference on the …,https://link.springer.com/chapter/10.1007/978-3-031-14179-9_4,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R005,Scholar,search,Random testing and evolutionary testing for fuzzing GraphQL APIs,2024,10.1145/3609427,,"A Belhadi, M Zhang, A Arcuri",ACM Transactions on the Web,https://dl.acm.org/doi/abs/10.1145/3609427,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R006,Scholar,search,AUTOMATED TEST CASE GENERATION FOR RESTFUL WEB APIS,2022,,,AM LÓPEZ,,https://idus.us.es/server/api/core/bitstreams/9fb5a122-a7c7-444c-93f2-b242b4f500e1/content,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R007,Scholar,search,Automated REST API Black-box Test Generation in Practice: An Experience Report from Industry,2026,,,"D Corradini, SY Shin, D Bianculli",2026 IEEE International …,https://ieeexplore.ieee.org/abstract/document/11600478/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R008,Scholar,search,Automated black-and white-box testing of restful apis with evomaster,2020,,,A Arcuri,IEEE Software,https://ieeexplore.ieee.org/abstract/document/9154427/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R009,Scholar,search,FuzzTheREST-Intelligent Automated Blackbox RESTful API Fuzzer,2023,,,TF Dias,,https://search.proquest.com/openview/9be0d9381e277574d74fc767acdf51f7/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R010,Scholar,search,On the faults found in REST APIs by automated test generation,2022,10.1145/3491038,,"B Marculescu, M Zhang, A Arcuri",ACM Transactions on Software …,https://dl.acm.org/doi/abs/10.1145/3491038,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:18.063Z,
+R011,Scholar,search,Automated Test Data and Test Oracle Generation for REST APIs,2025,,,JCA Valenzuela,,https://idus.us.es/server/api/core/bitstreams/4bbe0929-d74c-40b1-bb0b-4f94cbf7db57/content,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.425Z,
+R012,Scholar,search,Open problems in fuzzing restful apis: A comparison of tools,2023,10.1145/3597205,,"M Zhang, A Arcuri",ACM Transactions on Software Engineering and …,https://dl.acm.org/doi/abs/10.1145/3597205,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.425Z,
+R013,Scholar,search,Validating HTTP Semantics in REST APIs With Constructed Call Sequence Scenarios,2026,,,"O Sahin, A Arcuri",arXiv preprint arXiv:2608.16239,https://arxiv.org/abs/2608.16239,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R014,Scholar,search,RESTful API automated test case generation with EvoMaster,2019,10.1145/3293455,,A Arcuri,ACM Transactions on Software Engineering and …,https://dl.acm.org/doi/abs/10.1145/3293455,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R015,Scholar,search,Adaptive rest api testing with reinforcement learning,2023,,,"M Kim, S Sinha, A Orso",2023 38th IEEE/ACM International …,https://ieeexplore.ieee.org/abstract/document/10298580/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R016,Scholar,search,Improving REST API robustness through continuous fuzzing: A case study,2023,,,D Haider,,https://repositum.tuwien.at/handle/20.500.12708/188203,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R017,Scholar,search,Automatic Test Data Generation for RESTful APIs: A Case Study on a Governmental System,,,,"W Valentim, JVS Costa, SA Andrade, AA Araújo…",Available at SSRN …,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7429725,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R018,Scholar,search,From requirements to executable tests: llm-based system test generation for rest apis,2026,,,J Kochanovskis,,https://epublications.vu.lt/object/elaba:308157395/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R019,Scholar,search,Introducing black-box fuzz testing for rest apis in industry: Challenges and solutions,2025,,,"A Arcuri, A Poth, O Rrjolli",2025 IEEE Conference on Software …,https://ieeexplore.ieee.org/abstract/document/10988923/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R020,Scholar,search,Evaluating fuzzing tools for automated testing of rest apis using openapi specification,2023,,,A Tokos,,https://www.doria.fi/handle/10024/187395,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:41.426Z,
+R021,Scholar,search,Systematic Literature Review: RESTful API Testing Using Machine Learning Techniques,2025,,,"BA Otieno, E Araka",… of the Kenya National Commission for …,https://journals.unesco.go.ke/index.php/jknatcom/article/view/449,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.416Z,
+R022,Scholar,search,White-box and black-box fuzzing for GraphQL APIs,2022,,,"A Belhadi, M Zhang, A Arcuri",arXiv preprint arXiv:2209.05833,https://arxiv.org/abs/2209.05833,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.416Z,
+R023,Scholar,search,Advanced white-box heuristics for search-based fuzzing of rest apis,2024,10.1145/3652157,,"A Arcuri, M Zhang, J Galeotti",ACM Transactions on Software …,https://dl.acm.org/doi/abs/10.1145/3652157,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.416Z,
+R025,Scholar,search,REST API testing with verified LLM-inferred dependencies and response-driven refinement,2026,,,"T Nguyen, T Nguyen, H Nguyen, V Nguyen…",arXiv preprint arXiv …,https://arxiv.org/abs/2608.17546,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.416Z,
+R026,Scholar,search,Combining TSL and LLM to Automate REST API Testing: A Comparative Study,2025,,,"T Barradas, A Paes, VO Neves",arXiv preprint arXiv:2509.05540,https://arxiv.org/abs/2509.05540,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.416Z,
+R027,Scholar,search,An Intelligent Framework for Automated API Testing and Defect Detection in RESTful Web Applications,2026,,,"D Naista, DD Pratiwi",Journal of Intelligent Data …,https://ejournal.radenintan.ac.id/index.php/jidsit/article/view/32798,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.417Z,
+R028,Scholar,search,ARTE: Automated generation of realistic test inputs for web APIs,2022,,,"JC Alonso, A Martin-Lopez, S Segura…",IEEE Transactions …,https://ieeexplore.ieee.org/abstract/document/9712422/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.417Z,
+R029,Scholar,search,Enhancing search-based testing with testability transformations for existing APIs,2021,10.1145/3477271,,"A Arcuri, JP Galeotti",ACM Transactions on Software Engineering and …,https://dl.acm.org/doi/abs/10.1145/3477271,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.417Z,
+R030,Scholar,search,Automated API Testing for Enterprise System Integration,2024,,,"TFT Minoungou, AI Abdulwahab, SO Oyesiji…",International Journal of …,https://ijrast.co.in/index.php/ijrast/article/download/123/116,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:48.417Z,
+R031,Scholar,search,Fuzzing REST APIs in Industry: Necessary Features and Open Problems,2026,,,"A Arcuri, A Poth, O Rrjolli, P Garrett…",arXiv preprint arXiv …,https://arxiv.org/abs/2604.01759,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R032,Scholar,search,Automatic unit test generation for deep learning frameworks based on API knowledge,2023,,,"A Narayanan, J Wang, L Shi, M Wei, S Wang",arXiv preprint arXiv …,https://arxiv.org/abs/2307.00404,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R033,Scholar,search,Using OAI Overlay to Enhance REST API Fuzzing,2026,,,"O Sahin, M Zhang, A Poth, O Rrjolli, A Faes…",arXiv preprint arXiv …,https://arxiv.org/abs/2607.04325,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R034,Scholar,search,Reinforcement learning-based REST API testing with multi-coverage,2024,,,"TQ Nguyen, NH Cong, NM Quach…",… on Knowledge and …,https://ieeexplore.ieee.org/abstract/document/11063636/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R035,Scholar,search,"The Role of Test Automation Frameworks In Enhancing Software Reliability: A Review Of Selenium, Python, And API Testing Tools",2024,,,"SN Jyoti, MR Islam, SP Kudapa",International Journal of Business …,https://ijbei-journal.org/index.php/ijbei/article/view/18,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R036,Scholar,search,Req2test: an approach for the automatic generation of unit tests from user stories using llms,2026,10.1145/3748522.3780013,,"M França, F Benitti",Proceedings of the 41st ACM/SIGAPP Symposium …,https://dl.acm.org/doi/abs/10.1145/3748522.3780013,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R037,Scholar,search,Automated Black-Box and Manual Basis Path Testing on E-OBE Application,2026,,,"AAN Farizqi, MHP Swari, IGSM Diyasa",bit-Tech,https://jurnal.kdi.or.id/index.php/bt/article/view/4098,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R038,Scholar,search,JavaScript SBST heuristics to enable effective fuzzing of NodeJS web APIs,2023,10.1145/3593801,,"M Zhang, A Belhadi, A Arcuri",ACM Transactions on Software …,https://dl.acm.org/doi/abs/10.1145/3593801,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R039,Scholar,search,When Specifications Meet Reality: Uncovering API Inconsistencies in Ethereum Infrastructure,2026,10.1145/3798219,,"J Ma, N He, J Xi, M Xing, L Liu, J Luo, X Fu…",Proceedings of the …,https://dl.acm.org/doi/abs/10.1145/3798219,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R040,Scholar,search,"Systematic mapping study of test generation for microservices: Approaches, challenges, and impact on system quality",2025,,,"T Miao, AI Shaafi, E Song",Electronics,https://www.mdpi.com/2079-9292/14/7/1397,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:52.244Z,
+R041,Scholar,search,MASTOR: A Multi-Agent Approach to Semantic Test Oracle Generation for RESTful APIs,2026,,,"S Deng, R Huang, Z Yang, M Zhang, X Xie…",arXiv preprint arXiv …,https://arxiv.org/abs/2606.10465,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R042,Scholar,search,MASTEST: A LLM-Based Multi-Agent System For RESTful API Tests,2025,,,"X Han, H Zhu",arXiv preprint arXiv:2511.18038,https://arxiv.org/abs/2511.18038,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R043,Scholar,search,Testing of GraphQL APIs,,,,"K Saito, Y Tahara, A Ohsuga, Y Sei",Agents and Artificial Intelligence …,https://books.google.com/books?hl=en&lr=&id=fJv1EQAAQBAJ&oi=fnd&pg=PA103&dq=(%22REST+API%22+OR+%22web+API%22+OR+RESTestBench+OR+%22OpenAPI%22)%0AAND%0A(%22equivalence+partitioning%22+OR+%22equivalence+class%22+OR+%22invalid+input%22+OR+%22black-box+test+generation%22)%0AAND%0A(%22mutation+score%22+OR+%22mutation+testing%22+OR+%22fault+detection%22)&ots=6TMnt9THtx&sig=1Tm8YseZlLYnSDkEdE-dmJghns8,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R044,Scholar,search,JavaScript instrumentation for search-based software testing: A study with RESTful APIs,2022,,,"M Zhang, A Belhadi, A Arcuri",2022 IEEE Conference on Software …,https://www.computer.org/csdl/proceedings-article/icst/2022/667900a105/1E2wDFSmFkQ,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R045,Scholar,search,Testing Medical Rules Web Services in Practice,2024,,,"C Laaber, S Ali, T Schwitalla, JF NygÃĨrd",arXiv preprint arXiv:2412.11731,https://arxiv.org/abs/2412.11731,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R046,Scholar,search,FERRARI: FailurE RepRoduction through automatic test cAse generation and stack tRace analysIs,2024,,,"V Pontillo, M Vandercammen…",23rd Belgium …,https://researchportal.vub.be/en/publications/ferrari-failure-reproduction-through-automatic-test-case-generati/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R047,Scholar,search,Automatic Generation of Energy Efficient System Tests,2022,,,LFCM Gonçalves,,https://search.proquest.com/openview/394f47063e09516ab096dffcc0ee05cb/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R048,Scholar,search,Automated grey-box testing of microservice architectures,2022,,,"L Giamattei, A Guerriero…",2022 IEEE 22nd …,https://ieeexplore.ieee.org/abstract/document/10062422/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R049,Scholar,search,On the impact of input models on the fault detection capabilities of combinatorial testing,2024,10.1007/s42979-024-03134-3,,"C Baumann, Y Koroglu, F Wotawa",SN Computer Science,https://link.springer.com/article/10.1007/s42979-024-03134-3,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R050,Scholar,search,Contract-Based Automated Testing Framework for Event-Driven Microservices Utilizing Large Language Models,2025,,,B Tutumlu,,https://search.proquest.com/openview/d65b3a624fa643fd42896d2fea34dea9/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:55:55.638Z,
+R051,Scholar,search,Automatic and scalable fault detection for mobile applications,2014,10.1145/2594368.2594377,,"L Ravindranath, S Nath, J Padhye…",Proceedings of the 12th …,https://dl.acm.org/doi/abs/10.1145/2594368.2594377,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R052,Scholar,search,An exploratory study on faults in web API integration in a large-scale payment company,2018,10.1145/3183519.3183537,,"J Aué, M Aniche, M Lobbezoo…",Proceedings of the 40th …,https://dl.acm.org/doi/abs/10.1145/3183519.3183537,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R053,Scholar,search,Automated API Testing Framework for Scalable Service Oriented Applications,2020,,,PR Marri,Cross-Disciplinary Knowledge …,http://cross-disciplinaryknowledgesystems.com/index.php/cdks/article/view/69,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R054,Scholar,search,GQL-QL: A Reinforcement Learning Framework for High-Coverage Automated Testing of GraphQL APIs,2025,10.1007/978-3-032-25035-3_6,,"K Saito, Y Tahara, A Ohsuga, Y Sei",International Conference on Agents …,https://link.springer.com/chapter/10.1007/978-3-032-25035-3_6,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R055,Scholar,search,Specification and automated analysis of inter-parameter dependencies in web APIs,2021,,,"A Martin-Lopez, S Segura, C Müller…",IEEE Transactions on …,https://ieeexplore.ieee.org/abstract/document/9319562/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R056,Scholar,search,Benchmarking Component and Integration Testing in Microservices: Test Suites and Fault Analysis on TrainTicket,2025,,,"L Gregor, M Skalski, A Pretschner",2025 IEEE International …,https://ieeexplore.ieee.org/abstract/document/11126132/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R057,Scholar,search,SilentProbe: Measuring silent failure in production APIs used as agent tools,2026,,,"Z Li, S Ye, F Guo, Z Dang",arXiv preprint arXiv:2609.00035,https://arxiv.org/abs/2609.00035,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R058,Scholar,search,"RPCSpecter: Detecting Blockchain RPC Bugs through a Specification-Driven, Constraint-Aware Fuzzing Approach",2026,10.1145/3832105,,"Y Xiao, Y Nan, Z Zhong, M Ye, Z Zheng",Proceedings of the ACM on …,https://dl.acm.org/doi/abs/10.1145/3832105,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R059,Scholar,search,Towards More Realistic Assertion Generation under Mixed-Assertion Scenario,2026,10.1145/3832214,,"H Li, KE, W Sun, Q Zhang, M Yan",Proceedings of the ACM on Software …,https://dl.acm.org/doi/abs/10.1145/3832214,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R060,Scholar,search,"AI-powered unit test generation via multi-LLM chaining: a case study with GPT-4o, Gemini, and Claude-3.5",2025,,,"C Kumar, US Ponaka, PVLN Naidu…",IEEE …,https://ieeexplore.ieee.org/abstract/document/11269709/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:00.551Z,
+R061,Scholar,search,MR-Scout: Automated synthesis of metamorphic relations from existing test cases,2024,10.1145/3656340,,"C Xu, V Terragni, H Zhu, J Wu, SC Cheung",ACM Transactions on …,https://dl.acm.org/doi/abs/10.1145/3656340,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R062,Scholar,search,Bigfuzz: Efficient fuzz testing for data analytics using framework abstraction,2020,10.1145/3324884.3416641,,"Q Zhang, J Wang, MA Gulzar, R Padhye…",Proceedings of the 35th …,https://dl.acm.org/doi/abs/10.1145/3324884.3416641,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R063,Scholar,search,Research on AI-Empowered Software Test Case Generation,,,,J Ping,lnsci.com.mo,https://lnsci.com.mo/uploads/papers/1789653759212-kwDG_4-S.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R064,Scholar,search,A robustness testing approach for RESTful Web services,2020,,,JAN Agnelo,,https://search.proquest.com/openview/8c1fe781dcfbed1d6881bf8f9fa3c3c3/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R065,Scholar,search,Especificación y Análisis Automático de Dependencias Inter-Parámetro en APIs Web,2021,,,"A Martín López, S Segura Rueda, C Müller Cejás…",,https://idus.us.es/bitstreams/d6d3a64d-ed40-4e8a-afc4-03d0f0f39c8e/download,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R066,Scholar,search,"Automated and Effective Metamorphic Testing: Relation Discovery, Deduction, and Generation",2026,,,C Xu,,https://repository.hkust.edu.hk/ir/Record/1783.1-171496,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R067,Scholar,search,GENERATION OF STRUCTURED TEST DATA USING LLMS,,,,J KOMANICKÝ,dspace.vut.cz,https://dspace.vut.cz/server/api/core/bitstreams/12755ae8-39aa-4577-bf4c-d9a9dc7eda96/content,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R068,Scholar,search,Generative scenario-based testing on a real-world system,2017,,,"D Andersson, D Lindbom",,https://odr.chalmers.se/bitstreams/7bb845fa-8322-43af-a1cb-df1e70000e77/download,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R069,Scholar,search,Combinatorial methods for testing internet of things smart home systems,2022,10.1002/stvr.1805,,"B Garn, DP Schreiber, DE Simos…",Software Testing …,https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.1805,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R070,Scholar,search,Prioritization of mutation test case generation with centrality measures,2021,,,"ทรัพย์ มาก, ศุภ ชัย",,https://digital.car.chula.ac.th/chulaetd/5505/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:03.640Z,
+R071,Scholar,search,The integration of machine learning into automated test generation: A systematic mapping study,2023,10.1002/stvr.1845,,"A Fontes, G Gay","Software Testing, Verification and Reliability",https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.1845,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R072,Scholar,search,ICST 2026,,,,"J Guerreiro, S Kim, L Krodinger, J Yoon, G De Vita…",computer.org,https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/2iasXENesSs/pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R073,Scholar,search,Industrial Internship Report,2023,,,H Patel,,https://www.researchgate.net/profile/Om-Patel-11/publication/404864488_Explainable_AI_for_Industrial_Gear_Fault_Detection_Integrating_SHAP_and_LIME_with_Machine_Learning_Pipelines/links/6a05db90eb09b81b1a2e611a/Explainable-AI-for-Industrial-Gear-Fault-Detection-Integrating-SHAP-and-LIME-with-Machine-Learning-Pipelines.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R074,Scholar,search,Evolutionary Robustness Testing of Rest Services,2022,,,CFF Santos,,https://search.proquest.com/openview/17a3049ed8edd2519b5a6e724937d36d/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R075,Scholar,search,ChatHTTPFuzz: large language model-assisted IoT HTTP fuzzing,2025,10.1007/s13042-024-02527-3,,"Z Yang, H Peng, Y Jiang, X Li, H Du, S Wang…",International Journal of …,https://link.springer.com/article/10.1007/s13042-024-02527-3,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R076,Scholar,search,How does the use of Autonomous Penetration Testing Strengthen The Continuous Integration Flow,2024,,,J Eshak,,https://www.diva-portal.org/smash/get/diva2:1878228/FULLTEXT01.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R077,Scholar,search,"Approaches to Performance Optimization, Interoperability, and Security in Microservices",2023,,,K Munonye,,https://search.proquest.com/openview/b282e8d8572c0a4b6dcbd79cccfa74a9/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R078,Scholar,search,An Empirical Study of Testing and Release Practices for Machine Learning Software Systems,2021,,,M Openja,,https://search.proquest.com/openview/5051a8920f402dfc4a13e4a501d40aa8/1?pq-origsite=gscholar&cbl=18750&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R079,Scholar,search,Documentation-guided fuzzing for testing deep learning api functions,2020,,,Y Li,,https://uwspace.uwaterloo.ca/items/6c04d526-86a9-4c79-a24e-351645ff241a,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R080,Scholar,search,"Software Testing in the SDLC: A Structured Review of Testing Levels, Principles, and Lifecycle Practices",2026,,,"S Khalid, M Ashraf",Machines and Algorithms,http://knovell.org/MnA/index.php/ojs/article/view/99,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:07.560Z,
+R081,Scholar,search,Generování strukturovaných testovacích dat pomocí LLM,2026,,,J Komanický,,https://dspace.vut.cz/items/ff57ef99-636b-45b5-9c1e-baef46fe6b0f,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R082,Scholar,search,Security Testing for the Bluetooth Low Energy Protocol using Combinatorial Methods,2026,,,D Schreiber,,https://repositum.tuwien.at/handle/20.500.12708/226921,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R083,Scholar,search,Debugging Large and Long-Running Applications Using Generated Tests,2025,,,D Leskovar,,https://dspace.cuni.cz/handle/20.500.11956/202922,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R084,Scholar,search,No Accidental Software Agent First Canonical Code for Human Code Entropy Reduction and 30 to 500 times Lower Frontier Model Requirements,2026,,,J Taylor,arXiv preprint arXiv:2606.14357,https://arxiv.org/abs/2606.14357,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R085,Scholar,search,Visualization of software development metrics on a dashboard,2016,,,HM Vidal Dura,,https://upcommons.upc.edu/entities/publication/db48f66d-ad43-4e65-9879-961a9b7b0de8,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R086,Scholar,search,A preliminary fault taxonomy for multi-tenant SaaS systems,2019,,,"VHSC Pinto, SRS Souza…",2019 19th IEEE/ACM …,https://ieeexplore.ieee.org/abstract/document/8752873/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R087,Scholar,search,Input models for combinatorial testing using source annotations,2023,,,MH Fugger,,https://repositum.tuwien.at/handle/20.500.12708/189114,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R088,Scholar,search,DESIGN AND IMPLEMENTATION OF AN AI-BASED VISUAL ANOMALY DETECTION SYSTEM,2026,,,JK AKACHUKWU,,https://eprints.gouni.edu.ng/6011/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R089,Scholar,search,FAULT MANAGEMENT OF BUSINESS PROCESSES IN THE SERVICES CLOUD,2023,,,MA ZAHID,,https://sbasse.lums.edu.pk/sites/default/files/2023-07/PhD%20Thesis_Adeel%20Zahid_16030053.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R090,Scholar,search,COVERAGE-GUIDED FUZZING OF GRPC INTERFACE,2021,,,N Lappalainen,,https://trepo.tuni.fi/bitstream/handle/10024/124794/LappalainenNiko.pdf?sequence=2,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:11.554Z,
+R091,Scholar,search,A systematic review on microservice testing,2023,,,"M Panahande, J Miller",,https://www.researchsquare.com/article/rs-3158138/latest,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.386Z,
+R092,Scholar,search,A systematic review on software robustness assessment,2021,10.1145/3448977,,"N Laranjeiro, J Agnelo, J Bernardino",ACM Computing Surveys (CSUR),https://dl.acm.org/doi/abs/10.1145/3448977,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.386Z,
+R093,Scholar,search,Bioinformatics and Machine Learning tools for personalised medicine: variant calling pipelines and Dynamic Bayesian Networks,2025,,,E Hazizaj,,https://tesidottorato.depositolegale.it/handle/20.500.14242/196579,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R094,Scholar,search,Enhancing Software Test Planning With AI: Case Study,2026,,,J Tamminen,,https://aaltodoc.aalto.fi/items/09a948bb-9733-4005-bbee-808d0b611f4b,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R095,Scholar,search,Voting-based approximation of dependability attributes and its application to redundancy schemata in distributed computing environments,2020,,,J Buys,,https://repository.uantwerpen.be/link/irua/173040,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R096,Scholar,search,Um estudo sobre a aplicação de LLMs no teste de software,2025,,,MLS Oliveira,,https://repositorio.ufersa.edu.br/bitstreams/17675f1d-3703-4183-9e80-25c39b97b1ec/download,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R097,Scholar,search,Validation framework for a scalable and highly available server architecture,2017,,,S Sen,,https://t73f.de/static/thesis/2017_sen.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R098,Scholar,search,"A Systematic Evaluation Framework for Smart Contract Security Analyzers: Methods, Metrics, and Framework",2025,,,N Hejazi,,https://yorkspace.library.yorku.ca/items/5ba62e71-3019-4c6a-b334-1e1c7927b140,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R099,Scholar,search,Software Testing Strategies,2023,10.0000/9781837637850-001.pdf,,"M Heusser, M Larsen",,https://reference-global.com/download/chapter/9781837637850/10.0000/9781837637850-001.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R100,Scholar,search,A novel approach for web service annotation verification and service parameters validation using ontology,2016,10.1007/978-3-319-30348-2_35,,"S Shridevi, G Raju",Proceedings of the 3rd International Symposium on …,https://link.springer.com/chapter/10.1007/978-3-319-30348-2_35,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:16.387Z,
+R101,Scholar,search,Design theory methods and their applications to the science of security,2023,,,B Garn,,https://repositum.tuwien.at/handle/20.500.12708/193163,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R102,Scholar,search,"The impact of using a contract-driven, test-interceptor based software development approach",2023,,,"AJ Posthuma, F Solms, BW Watson",,https://scholar.sun.ac.za/bitstreams/e6326d0f-2160-4456-b6f4-c8d23df7ee80/download,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R103,Scholar,search,Improving the performance and reliability of mobile applications,2014,,,LR Sivalingam,,https://dspace.mit.edu/handle/1721.1/93068,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R104,Scholar,search,Encouraging students' responsible use of GenAI in software engineering education: An explanatory model and two institutional applications,2025,,,"V Gəruslu, Z Jafarov, A Mövsümova…",Available at SSRN …,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5932827,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R105,Scholar,search,"Service provider network anomaly detection: Standards, architecture, and algorithms for actual use by network operators",2026,,,AH Feng,,https://theses.hal.science/tel-05695737/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R106,Scholar,search,Pembangunan Aplikasi Top Up Digital Di Dm Sunthree Berbasis Website,2024,,,MR Muhyi,,https://elib.unikom.ac.id/id/eprint/10868/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R107,Scholar,search,"Model-based System Verification: Theoretical Framework, Key Technologies, and Future Prospects",2026,,,"B Sun, Y Ren, S Wang, Q Liu…",Journal of …,https://dc-china-simulation.researchcommons.org/journal/vol38/iss4/1/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R108,Scholar,search,Smart village: rancang bangun aplikasi essentials masyarakat Desa Kedungmulyo berbasis mobile dengan metode ADDIE,2025,,,I Tobroni,,http://etheses.uin-malang.ac.id/75696/,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R109,Scholar,search,St. JOHNS COLLEGE OF ENGINEERING & TECHNOLOGY,,,,M Tech,Essence,https://www.sjcet.ac.in/uploads/exam/M.Tech_SE_Syllabus_1-Year_II_Sem_2025-26(a)16-07-2026.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R110,Scholar,search,Exploring Higher Vocational Software Technology Education,2024,,,C Ping,,https://books.google.com/books?hl=en&lr=&id=6ygnEQAAQBAJ&oi=fnd&pg=PP6&dq=(%22REST+API%22+OR+%22web+API%22+OR+RESTestBench+OR+%22OpenAPI%22)%0AAND%0A(%22equivalence+partitioning%22+OR+%22equivalence+class%22+OR+%22invalid+input%22+OR+%22black-box+test+generation%22)%0AAND%0A(%22mutation+score%22+OR+%22mutation+testing%22+OR+%22fault+detection%22)&ots=Y57kjoCt8m&sig=894x19Wah6FF4-D56_rQaewfOEc,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:20.079Z,
+R111,Scholar,search,I. 회의 개최결과,,,,문양세， 안정호， 이경우， 이상환， 이정륜， 이주연…,dbpia.co.kr,https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12882103,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R112,Scholar,search,"基于模型的系统验证: 理论框架, 关键技术及未来展望",2026,,,孙波， 任羿， 王偲霖， 刘奇， 李志栋,系统仿真学报,https://www.china-simulation.com/CN/abstract/abstract3888.shtml,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R113,Scholar,search,LISA Pipeline Runner architecture,2025,,,MES Pietrini,PQDT-Global,https://search.proquest.com/openview/6cfd69997cecacef8917658b8418eceb/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R114,Scholar,search,ICSTW 2026,,,,"V Terragni, C Dimopoulou, F Pastore",computer.org,https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/2iat5QclRII/pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R115,Scholar,search,Encouraging Responsible Usage of AI in Education: A Design-Oriented Model,,,,"V Gəruslu, Z Jafarov, A Mövsümova, A Namazov…",researchgate.net,https://www.researchgate.net/profile/Vhid-Gruslu/publication/401669078_Encouraging_Responsible_GenAI_Use_in_Software_Engineering_Education_A_Design-Oriented_Model/links/69b839e4a685ad71ef8aa5ad/Encouraging-Responsible-GenAI-Use-in-Software-Engineering-Education-A-Design-Oriented-Model.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R116,Scholar,search,Quantum software development: a survey.,2024,,,"L Jiménez-Navajas, F Bühler, F Leymann…",Quantum Inf …,https://www.rintonpress.com/xxqic24/qic-24-78/0609-0642.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R117,Scholar,search,Syllabus for Semester V,,,,BV Bhavan's,bhavans.ac.in,https://bhavans.ac.in/college/uploads/TYBSCIT-SEM-5-&-6-SYLLABUS-UNDER-NEP-2025-2026.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.476Z,
+R118,Scholar,search,Bharatiya Vidya Bhavan's Sardar Patel Institute of Technology,,,,SY MCA,library.spit.ac.in,https://library.spit.ac.in/AS2023/mca-sem-3-4-2023-25.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.477Z,
+R119,Scholar,search,SCHEME OF EXAMINATION & DETAILED SYLLABUS,,,,GG SINGH,Applied Physics,http://bvicam.in/Content/ForntEnd/PDF/MCA%20Scheme%20and%20Syllabus%20of%202%20years%20duration%20w.e.f.%20Academic%20Year%202020-2021.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.477Z,
+R120,Scholar,search,Accelerating Fault Injection Campaigns Using Failure Models,2023,,,BM Graça,,https://search.proquest.com/openview/59299b8e91fed30300ac0f3c64d4dabd/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:24.477Z,
+R121,Scholar,search,Multi-Language Software Metrics,2021,,,GDM Teixeira,,https://search.proquest.com/openview/8de51738c54fd2abdd96e993b0830891/1?pq-origsite=gscholar&cbl=2026366&diss=y,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:28.269Z,
+R122,Scholar,search,Master of Computer Applications,,,,M Tech,rvce.edu.in,https://rvce.edu.in/wp-content/uploads/2026/04/13.MCA-2025-edition-FINAL-SCHEME-SYLLABUS.pdf,"(""REST API"" OR ""web API"" OR RESTestBench OR ""OpenAPI"")
+AND
+(""equivalence partitioning"" OR ""equivalence class"" OR ""invalid input"" OR ""black-box test generation"")
+AND
+(""mutation score"" OR ""mutation testing"" OR ""fault detection"")",2026-12-08T07:56:28.270Z,
+R124,Scholar,search,Resttestgen: automated black-box testing of restful apis,2020,,,"E Viglianisi, M Dallago…",2020 IEEE 13th …,https://ieeexplore.ieee.org/abstract/document/9159077/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:15.909Z,
+R125,Scholar,search,Automated black‐box testing of nominal and error scenarios in RESTful APIs,2022,10.1002/stvr.1808,,"D Corradini, A Zampieri, M Pasqua…",Software Testing …,https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.1808,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:15.910Z,
+R126,Scholar,search,Automated test input generation for testing representational state transfer (REST) application programming interface (API) using parameter fuzzing,2023,,,"CH Liu, SL Chen, HK Huang",2023 IEEE 6th International …,https://ieeexplore.ieee.org/abstract/document/10332662/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:15.910Z,
+R127,Scholar,search,Empirical comparison of black-box test case generation tools for RESTful APIs,2021,,,"D Corradini, A Zampieri, M Pasqua…",2021 IEEE 21st …,https://ieeexplore.ieee.org/abstract/document/9610682/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:19.744Z,
+R128,Scholar,search,Enhancing REST API Fuzzing with Access Policy Violation Checks and Injection Attacks,2026,,,"O Sahin, M Zhang, A Arcuri",arXiv preprint arXiv:2604.00702,https://arxiv.org/abs/2604.00702,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:19.744Z,
+R129,Scholar,search,Transformation of REST API to GraphQL for OpenTOSCA,2017,,,ES Ghebremicael,,https://elib.uni-stuttgart.de/items/b27dd2b1-31c1-406c-b5cf-d8fd09fe5506,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:19.744Z,
+R131,Scholar,search,Trailblazer: Practical End-to-end Web API Fuzzing (Registered Report),2025,10.1145/3713081.3731717,,"L Pan, S Cohney, T Murray, VT Pham",Proceedings of the 34th ACM …,https://dl.acm.org/doi/abs/10.1145/3713081.3731717,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:24.461Z,
+R132,Scholar,search,Revealing inputs causing web API performance latency using response-time-guided genetic algorithm fuzzing,2024,10.1007/s10015-024-00957-4,,"YT Huang, SJ Lee",Artificial Life and Robotics,https://link.springer.com/article/10.1007/s10015-024-00957-4,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:24.461Z,
+R133,Scholar,search,Fatdog: Hadoop based test data generation tool for restful web service,2017,,,"J Liu, W Chen",2017 IEEE 41st Annual Computer Software and …,https://ieeexplore.ieee.org/abstract/document/8029939/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.409Z,
+R134,Scholar,search,Mutation‐Based Harmony Search Algorithm for Hybrid Testing of Web Service Composition,2018,10.1155/2018/4759405,,"E Maythaisong, W Songpan",Computational Intelligence and …,https://onlinelibrary.wiley.com/doi/abs/10.1155/2018/4759405,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.409Z,
+R135,Scholar,search,Kubefuzzer: Automating restful api vulnerability detection in kubernetes,2024,,,"T Zheng, R Tang, X Chen, C Shen","Computers, Materials and Continua",https://www.sciencedirect.com/org/science/article/pii/S154622182400746X,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.410Z,
+R136,Scholar,search,Optimized test data generation for RESTful web service,2017,,,"J Liu, W Chen",2017 24th Asia-Pacific Software Engineering …,https://ieeexplore.ieee.org/abstract/document/8306002/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.410Z,
+R137,Scholar,search,A black box tool for robustness testing of REST services,2021,,,"N Laranjeiro, J Agnelo, J Bernardino",IEEE Access,https://ieeexplore.ieee.org/abstract/document/9344640/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.410Z,
+R138,Scholar,search,"Web API Development with ASP. NET Core 8: Learn techniques, patterns, and tools for building high-performance, robust, and scalable web APIs",2024,,,X Yan,,https://books.google.com/books?hl=en&lr=&id=bhb5EAAAQBAJ&oi=fnd&pg=PP1&dq=(%22REST+API%22+OR+%22RESTful+API%22+OR+%22web+API%22+OR+%22RESTful+web+services%22+OR+%22REST+APIs%22+OR+%22OpenAPI%22)+AND+(%22equivalence+partitioning%22+OR+%22equivalence+class+partitioning%22+OR+%22equivalence+classes%22+OR+%22input+domain+partitioning%22+OR+%22input+space+partitioning%22+OR+%22invalid+input%22)+AND+(%22mutation+score%22+OR+%22mutation+testing%22+OR+%22mutation+analysis%22+OR+%22fault+detection%22+OR+%22defect+detection%22+OR+%22test+effectiveness%22)&ots=GPFV5yA9Rd&sig=ruSn2LKK73ZRAHrsWPUxB4bwb_E,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:28.410Z,
+R139,Scholar,search,FUZZ TESTING OF REST API,,,,BP SEGEDY,theses.cz,https://theses.cz/id/wmdjnm/23094.pdf,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:32.109Z,
+R140,Scholar,search,Generating highly-structured input data by combining search-based testing and grammar-based fuzzing,2020,10.1145/3324884.3418930,,"M Olsthoorn, A van Deursen, A Panichella",Proceedings of the 35th …,https://dl.acm.org/doi/abs/10.1145/3324884.3418930,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:32.109Z,
+R141,Scholar,search,Fuzz testování REST API,2020,,,P Segedy,,https://theses.cz/id/wmdjnm/23094_Archive.pdf,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:32.109Z,
+R142,Scholar,search,Fuzzing JSON API Clients,2023,,,H Roukema,,http://www.cs.ru.nl/bachelors-theses/2023/Harm_Roukema___1029070___Fuzzing_JSON_API_Clients.pdf,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:35.464Z,
+R143,Scholar,search,Debugging inputs,2020,10.1145/3377811.3380329,,"L Kirschner, E Soremekun, A Zeller",Proceedings of the ACM/IEEE 42nd …,https://dl.acm.org/doi/abs/10.1145/3377811.3380329,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:35.464Z,
+R144,Scholar,search,From CRUD to Autonomous Agents: Formal Validation and Zero-Trust Security for Semantic Gateways in AI-Native Enterprise Systems,2026,,,I Peyrano,arXiv preprint arXiv:2604.25555,https://arxiv.org/abs/2604.25555,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:35.464Z,
+R145,Scholar,search,Vulnerability assessment of web services with model-based mutation testing,2018,,,"F Siavashi, D Truscan, J Vain",2018 IEEE international …,https://ieeexplore.ieee.org/abstract/document/8424981/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:35.464Z,
+R146,Scholar,search,Automatic property-based testing of graphql apis,2021,,,"S Karlsson, A Čaušević…",2021 IEEE/ACM …,https://ieeexplore.ieee.org/abstract/document/9463000/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:35.465Z,
+R147,Scholar,search,Token Efficient Task Execution via Application Behavior Modeling for Web Agents,2026,,,"A Ianta, E Stroulia",arXiv preprint arXiv:2609.13491,https://arxiv.org/abs/2609.13491,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:39.057Z,
+R148,Scholar,search,An approach to assess robustness of MQTT-based IoT systems,2025,,,"B Jesus, F Lins, N Laranjeiro",Internet of Things,https://www.sciencedirect.com/science/article/pii/S2542660525001039,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:39.057Z,
+R149,Scholar,search,Automata Learning for React Web Applications,2025,,,"P Grubelnik, F Wotawa",2025 IEEE International Conference …,https://ieeexplore.ieee.org/abstract/document/10962489/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:39.057Z,
+R150,Scholar,search,A Sandbox-Oriented Framework for Integrated API Vulnerability Discovery Under Adversarial Concurrency,2026,,,"H Shah, S Mazumder, V Mane, S Khatu…",2026 2nd …,https://ieeexplore.ieee.org/abstract/document/11581816/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:39.057Z,
+R151,Scholar,search,High Fidelity Models for Large Scale Stateful Services (Operational Systems),2026,,,"N Jaber, D Jin, B Kragl, E Magnago, G Petri…",… USENIX Symposium on …,https://www.usenix.org/conference/osdi26/presentation/jaber,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:39.057Z,
+R152,Scholar,search,MODEL-BASED WHITEBOX FUZZING REST WEB SERVICES TO DETECT VULNERABILITIES,2021,,,J Kleuskens,,https://research.ou.nl/files/41597273/Kleuskens_J_IM9906_AF_SE_scriptie_PURE.pdf,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R153,Scholar,search,Continuous testing and solutions for testing problems in continuous delivery: A systematic literature review,2018,,,"MA Mascheroni, E Irrazábal",Computación y Sistemas,https://www.scielo.org.mx/scielo.php?pid=S1405-55462018000301009&script=sci_abstract&tlng=pt,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R154,Scholar,search,JepREST 2.0 Testing REST Applications With Customized Semantics,2024,,,RA Riveiro,,https://run.unl.pt/entities/publication/dd033e18-f097-4666-91c0-2c5342c3f6a0,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R155,Scholar,search,Combining state and interface-based robustness testing for openstack components,2019,,,"W Cardoso, E Martins, N Laranjeiro…",2019 9th Latin …,https://ieeexplore.ieee.org/abstract/document/8995720/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R156,Scholar,search,Design and Evaluation of Application Programming Interface Based Reward State Synchronization for Gamified Electric Vehicle Charging Applications,2026,,,"DA Ningtyas, RIM Mandasari…",2026 International …,https://ieeexplore.ieee.org/abstract/document/11714426/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R157,Scholar,search,BOSQTGEN: Breaking the Sound Barrier in Test Generation,2025,,,"SM Asif, J Chen, ET Barr, M Marron",arXiv preprint arXiv:2510.19777,https://arxiv.org/abs/2510.19777,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:43.051Z,
+R158,Scholar,search,Faculty 1 Chair of Practical Computer Science Software Systems Engineering Study Program Cyber Security,2023,,,OZS Al-Wardi,,https://www.osama-alwardi.com/files/M_Sc_Thesis_Osama_Al_Wardi_Final.pdf,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R159,Scholar,search,Design and research of an online education system based on web service,2025,10.1145/3732801.3732882,,G Wang,Proceedings of the 2025 2nd International Conference …,https://dl.acm.org/doi/abs/10.1145/3732801.3732882,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R160,Scholar,search,Input repair via synthesis and lightweight error feedback,2022,,,"L Kirschner, E Soremekun, R Gopinath…",arXiv preprint arXiv …,https://arxiv.org/abs/2208.08235,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R161,Scholar,search,Turneringsmodul för slutspelsträd: Automatiserad testning och simulering som metod för kvalitetssäkring,2026,,,B Backman,,https://www.diva-portal.org/smash/record.jsf?pid=diva2:2067330,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R162,Scholar,search,Evaluating Interoperability of Medical Communication Protocols via Differential Testing,2024,10.1007/978-3-032-13800-2_7,,"P Anantharaman, V Varadharaju, CG Alvarez…",… on Cybersecurity in …,https://link.springer.com/chapter/10.1007/978-3-032-13800-2_7,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R163,Scholar,search,Differential testing of cross deep learning framework {APIs}: Revealing inconsistencies and vulnerabilities,2023,,,"Z Deng, G Meng, K Chen, T Liu, L Xiang…",32nd USENIX Security …,https://www.usenix.org/conference/usenixsecurity23/presentation/deng-zizhuang,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R164,Scholar,search,What all the phuzz is about: A coverage-guided fuzzer for finding vulnerabilities in php web applications,2024,10.1145/3634737.3661137,,"S Neef, L Kleissner, JP Seifert",Proceedings of the 19th ACM Asia …,https://dl.acm.org/doi/abs/10.1145/3634737.3661137,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R165,Scholar,search,UI driven dynamic analysis and testing of web applications,2023,,,RK Yandrapally,,https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0431524,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R166,Scholar,search,Testing and verification in service‐oriented architecture: a survey,2013,10.1002/stvr.1470,,"M Bozkurt, M Harman…","… Testing, Verification and …",https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.1470,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:46.657Z,
+R169,Scholar,search,Learning environments in software testing education: An overview,2023,10.1002/cae.22657,,"T Zivkovic, D Draskovic, B Nikolic",Computer Applications in …,https://onlinelibrary.wiley.com/doi/abs/10.1002/cae.22657,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:49.734Z,
+R170,Scholar,search,Grey-Box Fuzzing in Constrained Ultra-Large Systems: Lessons for SE Community,2025,10.1145/3696630.3728546,,"J Yu, Y Tu, Z Zhang, T Zhang, C Xu, W Wu…",Proceedings of the 33rd …,https://dl.acm.org/doi/abs/10.1145/3696630.3728546,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:49.734Z,
+R171,Scholar,search,Current trends in automated test case generation,2023,,,"T Potuzak, R Lipka",2023 18th Conference on Computer …,https://ieeexplore.ieee.org/abstract/document/10305909/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:49.734Z,
+R172,Scholar,search,Model-Guided Fuzzing of Distributed Systems,2025,10.1145/3763060,,"EB Gulcan, BK Ozkan, R Majumdar…",Proceedings of the ACM …,https://dl.acm.org/doi/abs/10.1145/3763060,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:49.734Z,
+R173,Scholar,search,Vulnerability detection on web browsers,2019,,,H Yu,,https://dr.ntu.edu.sg/server/api/core/bitstreams/38e11a74-901a-49da-9b6f-d32b71443a6f/content,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:49.734Z,
+R174,Scholar,search,LLMs in the heart of differential testing: A case study on a medical rule engine,2025,,,"E Isaku, C Laaber, H Sartaj, S Ali…",… IEEE Conference on …,https://ieeexplore.ieee.org/abstract/document/10989025/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.583Z,
+R175,Scholar,search,Greybox fuzzing for concurrency testing,2024,10.1145/3620665.3640389,,"D Wolff, Z Shi, GJ Duck, U Mathur…",Proceedings of the 29th …,https://dl.acm.org/doi/abs/10.1145/3620665.3640389,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.583Z,
+R176,Scholar,search,Testing the Robustness of IoT Messaging Middleware: A Case Study Using Rules and Large Language Models,2026,,,"B Jesus, F Aires, N Laranjeiro",IEEE Access,https://ieeexplore.ieee.org/abstract/document/11683433/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.583Z,
+R177,Scholar,search,Automated Summarization of Educational Videos,2025,,,"GH Meraz, A Moon, N Akter",,https://www.theseus.fi/handle/10024/907311,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.583Z,
+R178,Scholar,search,"Serverless Design Patterns and Best Practices: Build, secure, and deploy enterprise ready serverless applications with AWS to improve developer productivity",2018,,,B Zambrano,,https://books.google.com/books?hl=en&lr=&id=lppVDwAAQBAJ&oi=fnd&pg=PP1&dq=(%22REST+API%22+OR+%22RESTful+API%22+OR+%22web+API%22+OR+%22RESTful+web+services%22+OR+%22REST+APIs%22+OR+%22OpenAPI%22)+AND+(%22equivalence+partitioning%22+OR+%22equivalence+class+partitioning%22+OR+%22equivalence+classes%22+OR+%22input+domain+partitioning%22+OR+%22input+space+partitioning%22+OR+%22invalid+input%22)+AND+(%22mutation+score%22+OR+%22mutation+testing%22+OR+%22mutation+analysis%22+OR+%22fault+detection%22+OR+%22defect+detection%22+OR+%22test+effectiveness%22)&ots=I_SOCou6Ht&sig=2AtxWslm3tkjiLEH2vouZ24YyfQ,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.584Z,
+R179,Scholar,search,Three-Tier Disaster Logistics System Integrating GIS and MILP Optimization,2026,,,"DO Ratmana, MS Rohman…",Journal of Applied …,https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/12727/3629,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:58:57.584Z,
+R180,Scholar,search,Generating mock skeletons for lightweight Web service testing: a thesis presented in partial fulﬁlment of the requirements for the degree of Doctor of Philosophy in …,2021,,,TB Randunu Pathirannehelage,,https://mro.massey.ac.nz/items/34b5a1f3-d164-4dee-8bcc-28c7cac39bbb,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:02.599Z,
+R181,Scholar,search,Fries: Fuzzing rust library interactions via efficient ecosystem-guided target generation,2024,10.1145/3650212.3680348,,"X Yin, Y Feng, Q Shi, Z Liu, H Liu, B Xu",Proceedings of the 33rd ACM …,https://dl.acm.org/doi/abs/10.1145/3650212.3680348,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:02.599Z,
+R182,Scholar,search,FReAK: fault injection based resilience assessment of Kubernetes,2024,,,H Sreejith,,https://www.ideals.illinois.edu/items/131828,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:02.599Z,
+R183,Scholar,search,Cost-aware pareto optimal test suite minimisation for service-centric systems,2013,10.1145/2463372.2463551,,M Bozkurt,Proceedings of the 15th annual conference on Genetic …,https://dl.acm.org/doi/abs/10.1145/2463372.2463551,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:02.599Z,
+R184,Scholar,search,Property-Based Testing of Wafer Handling Robots via Model-Based Planning and Fuzzing,2026,10.1145/3832783.3834360,,"R Xu, J Liang, G Zheng, G Pu, T Su",Proceedings of the 41st IEEE/ACM …,https://dl.acm.org/doi/abs/10.1145/3832783.3834360,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:02.599Z,
+R185,Scholar,search,Maximizing test coverage for security threats using optimal test data generation,2023,,,"T Hussain, RB Faiz, M Aljaidi, A Khattak, G Samara…",Applied Sciences,https://www.mdpi.com/2076-3417/13/14/8252,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R186,Scholar,search,Automated Realistic Test Input Generation and Cost Reduction in Service-centric System Testing,2013,,,M Bozkurt,,https://discovery.ucl.ac.uk/id/eprint/1400300/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R187,Scholar,search,Assam Science and Technology University (ASTU),,,,L CE,Citeseer,,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R188,Scholar,search,Hallucinating certificates: Differential testing of TLS certificate validation using generative language models,2026,10.1145/3744916.3773203,,"MT Paracha, K Posluns, K Borgolte…",Proceedings of the …,https://dl.acm.org/doi/abs/10.1145/3744916.3773203,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R189,Scholar,search,Protocol-Driven Development: Governing Generated Software Through Invariants and Continuous Evidence,2026,,,"J He, D Yu",arXiv preprint arXiv:2605.12981,https://arxiv.org/abs/2605.12981,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R190,Scholar,search,OpenPort Protocol: A security governance specification for AI agent tool access,2026,,,"G Zhu, C Wang, Z Wang, Z Li, Q Li",arXiv preprint arXiv:2602.20196,https://arxiv.org/abs/2602.20196,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:06.352Z,
+R191,Scholar,search,bamSliceR: cross-cohort variant and allelic bias analysis for rare variants and rare diseases,2023,10.1101/2023.09.15.558026.abstract,,"YP Huang, L Harmon, E Gardner, X Ma, J Harsh, Z Xue…",bioRxiv,https://www.biorxiv.org/content/10.1101/2023.09.15.558026.abstract,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R192,Scholar,search,Data Stream Profiling: Evolutionary and Incremental Algorithms for Dependency Discovery,2022,,,S Cirillo,,https://tesidottorato.depositolegale.it/handle/20.500.14242/311650,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R193,Scholar,search,PhantomRift: A Novel Framework for Stealthy Microservice Disruption via Inferred Gateway Semantics and Deep Dependency Mapping,2025,,,"X Zhang, J Wang, J Liu, T Qu, M Liu…",MILCOM 2025-2025 …,https://ieeexplore.ieee.org/abstract/document/11309999/,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R194,Scholar,search,Mobile App & Backend Integration for Streamlined Library Operations: Approach with Cutting-Edge Technology,2023,,,R Zilahi,,https://www.theseus.fi/handle/10024/844459,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R195,Scholar,search,Full stack development in TypeScript with tRPC and React Native,2023,,,M Nivasalo,,https://www.theseus.fi/handle/10024/793117,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R196,Scholar,search,"Formal translation of YAWL workflow models to the Alloy formal specifications: a testing application: M. Rivadeh, S.-H. Mirian-Hosseinabadi",2023,10.1007/s10270-022-01043-8,,"M Rivadeh, SH Mirian-Hosseinabadi",Software and Systems Modeling,https://link.springer.com/article/10.1007/s10270-022-01043-8,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R197,Scholar,search,AI-Powered Phygital Dining: enhancing service accessibility and communication in web-based ordering systems,2026,,,"D Do, T Nguyen, X Zhao",,https://www.theseus.fi/items/89567bce-5f08-462d-88c2-f38b3117dff4,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.195Z,
+R198,Scholar,search,"Model-Based Verification and Testing of Web Services: Functionality, Robustness and Vulnerability Analysis",2020,,,F Siavashi,,https://www.doria.fi/bitstream/handle/10024/176843/siavashi_faezeh.pdf?sequence=5,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:12.196Z,
+R199,Scholar,search,A comparison of FFUF and Wfuzz for fuzz testing web applications,2021,,,M Mattsson,,https://www.doria.fi/handle/10024/181265,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:15.648Z,
+R200,Scholar,search,"bamSliceR: a Bioconductor package for rapid, cross-cohort variant and allelic bias analysis",2025,,,"YP Huang, L Harmon, E Deering-Gardner…",Bioinformatics …,https://academic.oup.com/bioinformaticsadvances/article-abstract/5/1/vbaf098/8121150,"(""REST API"" OR ""RESTful API"" OR ""web API"" OR ""RESTful web services"" OR ""REST APIs"" OR ""OpenAPI"") AND (""equivalence partitioning"" OR ""equivalence class partitioning"" OR ""equivalence classes"" OR ""input domain partitioning"" OR ""input space partitioning"" OR ""invalid input"") AND (""mutation score"" OR ""mutation testing"" OR ""mutation analysis"" OR ""fault detection"" OR ""defect detection"" OR ""test effectiveness"")",2026-12-08T07:59:15.648Z,
