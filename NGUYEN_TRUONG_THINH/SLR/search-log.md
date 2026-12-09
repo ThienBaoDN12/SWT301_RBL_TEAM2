@@ -89,10 +89,10 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 - Ngày: 2026-12-09 (làm lại theo README cập nhật ngày 2026-12-09 của nhóm trưởng, mục 8.1, 8.2, 8.3, 8.6, 8.9; thay cho lần lọc thử ngày 2026-12-07).
 - Công cụ: NotebookLM (chỉ là gợi ý; người làm chịu trách nhiệm xem lại). Nguồn đưa vào: `README.md` mới và `01_all_records.csv` (80 bản ghi). Prompt của nhóm trưởng, thêm yêu cầu trả cột `v1_evidence` (trích nguyên văn) và `v1_explanation`. Chạy theo lô 20 bản ghi.
 - Thứ tự xét: IC-Y → IC-L → IC-T → EC-O → IC-P → IC-I. Không xét IC-E, EC-S, EC-N, EC-A ở vòng này.
-- IC-Y: mốc 2017 trong README mới chỉ là đề xuất, chưa được duyệt nên KHÔNG áp dụng (README: "Do not apply an unapproved cutoff"). NotebookLM lúc đầu loại R003 theo IC-Y; đã yêu cầu xét lại, R003 chuyển sang IC-P.
+- IC-Y: áp dụng mốc 2017 (người làm xác nhận ngày 2026-12-09 theo thống nhất của nhóm; README ghi đề xuất 2017). Bản ghi trước 2017 bị loại với mã IC-Y vì IC-Y được xét đầu tiên: R003 (2014), R037 FSE 2016 và R053 ASE '16 (hai cuốn kỷ yếu, trước đó ghi IC-T).
 - `v1_reason` chỉ ghi một mã chính; `v1_evidence` là cụm từ trích nguyên văn từ title/abstract/metadata (đã kiểm tra: cả 80 đều có thật trong bản ghi). Với 64 cuốn kỷ yếu, evidence là phần đầu tiêu đề có chữ "Proceedings".
-- Kết quả: 80 bản ghi; INCLUDE 0; Unsure 7 (IC-I?: R001, R004, R005, R009, R019, R025, R034); EXCLUDE 73 (IC-T 64, IC-P 8, EC-O 1).
-- Thay đổi so với lần lọc thử 2026-12-07: R011, R018 (RPC blockchain) và R015 (GraphQL) chuyển thành EXCLUDE IC-P vì README mới chỉ nhận nghiên cứu có thành phần REST API; R007, R008 (unit test) chuyển từ EC-O sang IC-P; R002 từ IC-P sang EC-O; R003 từ IC-Y sang IC-P.
+- Kết quả: 80 bản ghi; INCLUDE 0; Unsure 7 (IC-I?: R001, R004, R005, R009, R019, R025, R034); EXCLUDE 73 (IC-T 62, IC-P 7, IC-Y 3, EC-O 1).
+- Thay đổi so với lần lọc thử 2026-12-07: R011, R018 (RPC blockchain) và R015 (GraphQL) chuyển thành EXCLUDE IC-P vì README mới chỉ nhận nghiên cứu có thành phần REST API; R007, R008 (unit test) chuyển từ EC-O sang IC-P; R002 từ IC-P sang EC-O; R003 vẫn là IC-Y.
 - Chuyển sang vòng 2 (cần full-text): 7 bản ghi Unsure.
 
 ## 10. Bổ sung abstract cho 64 cuốn kỷ yếu (2026-12-08)
