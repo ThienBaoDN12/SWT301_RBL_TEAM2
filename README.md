@@ -8,10 +8,11 @@ This academic research project focuses on software testing and follows the Resea
 
 | No. | Full Name | Student ID | Role |
 |---|---|---|---|
-| 1 | | | Team Leader |
-| 2 | | | Member |
-| 3 | | | Member |
-| 4 | | | Member |
+| 1 | Dang Nhat Thien Bao | SE200031 | Team Leader |
+| 2 | Le Kim Cuong | SE200933 | Member |
+| 3 | Ho Tan Phuc | SE196705 | Member |
+| 4 | Tuong Minh Huan | SE194409 | Member |
+| 5 | Nguyen Truong Thinh | SE194340 | Member |
 
 ## 3. Repository Structure
 
@@ -141,31 +142,57 @@ All members must apply the approved criteria consistently. The authoritative RQ-
 
 ### 8.1. Fixed Inclusion Criteria
 
-| Code | Description |
+| Code | Criterion | Operational definition |
+|---|---|---|
+| IC-L | Language | The main text must be written in English. Do not infer language from author names, affiliations, or country. If language is uncertain, verify it rather than excluding on assumption. |
+| IC-T | Publication type | An individual paper published in an academic conference or journal. Exclude standalone theses, blogs, unpublished preprints, datasets, replication packages, software artifacts, and complete proceedings volumes containing multiple papers. Individual conference papers remain eligible; verify the published version when metadata is ambiguous. |
+| IC-E | Quantitative evidence | At least one numerical empirical result in a table or figure. Relevant examples include requirement-based mutation score, conventional mutation score, killed mutants, fault detection, coverage, test effectiveness, test-suite size, and execution cost. Apply only during full-text screening. |
+
+### 8.2. Project-Specific Criteria — SP27-W4-05
+
+**Research title:** Invalid equivalence classes and requirement-based mutation score on RESTestBench
+
+**Research question:** On a 20-requirement subset of RESTestBench, does adding invalid equivalence classes to equivalence partitioning (EP) yield a higher requirement-based mutation score than EP using valid classes only?
+
+| PICOS | Definition |
 |---|---|
-| IC-L | The paper is written in English. |
-| IC-T | The paper is published in an academic conference or journal; blogs, theses, and unpublished preprints are not eligible. |
-| IC-E | The full text contains at least one quantitative result presented in a table or figure. |
+| P | Black-box REST API test generation from requirements, OpenAPI specifications, and parameter constraints. |
+| I | Equivalence partitioning with valid and invalid input classes, selecting one representative per class using a script. |
+| C | Valid-only equivalence partitioning using the same script and specifications. |
+| O | Requirement-based mutation score calculated by RESTestBench. |
+| S | Paired experiment on 20 requirements; five repetitions with different random seeds and a two-sided Wilcoxon signed-rank test. |
 
-### 8.2. Research Question-Specific Criteria
+| Code | Criterion | Operational definition |
+|---|---|---|
+| IC-Y | Publication year | Published in or after 2017 (proposed cutoff, pending supervisor approval), to focus on modern specification-based REST API testing. Record the approved year and justification before formal screening. Do not apply an unapproved cutoff. |
+| IC-P | Population and task | Studies black-box test-case design, generation, selection, or evaluation at REST API level, including OpenAPI-, requirement-, and parameter-constraint-based testing. Hybrid methods qualify if they include a relevant black-box REST API component. Exclude studies confined to unit-level, UI, GraphQL, SOAP, or RPC testing without a relevant REST API component. |
+| IC-I | Intervention | Uses equivalence partitioning (EP/ECP), input domain or input space partitioning, or a demonstrably equivalent mechanism that systematically divides input values into classes and selects test values from them. Valid-only and invalid-class approaches are eligible, including EP combined with boundary value analysis. Constraint-based or negative testing qualifies only when the underlying partitioning mechanism is established. Random testing, fuzzing, mutation testing, or LLM-based generation alone does not establish eligibility. If the mechanism is unclear, mark Unsure (IC-I?) rather than automatically excluding. |
+| EC-O | Out-of-scope task | Exclude API implementation or backend development without an API-testing contribution; debugging, fault localization, program repair, or code generation rather than test generation; performance optimization or security exploitation without relevant REST API test design or evaluation; and unrelated testing tasks. Security or performance contexts alone are not grounds for exclusion if IC-P and IC-I are met. |
 
-| Code | Description |
-|---|---|
-| IC-Y | Minimum publication year, with justification, as specified in the approved RQ. |
-| IC-P | The research task and population or data type defined in PICO.P. |
-| IC-I | The technique, tool, or intervention defined in PICO.I. |
-| EC-O | Out-of-scope tasks, including at least two tasks commonly confused with IC-P, defined in the approved protocol. |
+The exact RESTestBench benchmark, 20-requirement subset, valid-only comparator, five repetitions, script-only implementation, and statistical test are features of the proposed experiment, not mandatory SLR eligibility criteria. AI-assisted methods are eligible if they meet IC-P and IC-I. Do not require every included study to report the exact requirement-based mutation score or match all four PICO components.
 
-Lock these criteria before screening. Do not change them arbitrarily after reviewing search results. Do not invent an unapproved minimum year or other eligibility requirement.
+**Operational examples (assuming preceding criteria are satisfied):**
+
+| Study description | Round 1 decision | Primary reason |
+|---|---|---|
+| REST API testing using valid and invalid equivalence classes | INCLUDE | |
+| REST API test generation combining EP and boundary value analysis | INCLUDE | |
+| Constraint-based REST API testing with unclear input partitioning | Unsure | IC-I? |
+| REST API fuzzing with confirmed random generation and no partitioning | EXCLUDE | IC-I |
+| Equivalence partitioning for unit tests only, without REST API testing | EXCLUDE | IC-P |
+| REST API development without a testing contribution | EXCLUDE | EC-O |
+| Relevant study available only as a confirmed unpublished thesis | EXCLUDE | IC-T |
+
+These operational definitions are specific to SP27-W4-05. Members with other RQs must use their own approved IC-Y, IC-P, IC-I, and EC-O definitions while retaining the fixed criteria and common screening procedure. Record approved definitions in the team criteria file. Because an initial pilot screening has already been performed, retain its results, document this protocol revision, confirm the cutoff, and re-screen consistently before finalizing eligibility.
 
 ### 8.3. Fixed Exclusion Criteria
 
-| Code | Description |
-|---|---|
-| EC-D | Duplicate of an existing paper. |
-| EC-A | Full text remains unavailable after all required retrieval methods have been attempted and documented. |
-| EC-S | Paper shorter than four pages, including short abstracts and posters. |
-| EC-N | No empirical experiment, such as a vision paper or tutorial. |
+| Code | Criterion | Operational definition |
+|---|---|---|
+| EC-D | Duplicate study | Same normalized DOI, matching normalized title, authors and year, or confirmed versions of the same study. Keep the more complete or officially published record; prefer the extended journal version over its conference predecessor. Handle in deduplication only. |
+| EC-A | Full text unavailable | Full text remains unavailable after the required authorized retrieval attempts and deadline have been documented. Missing PDF URL or publisher authentication alone is insufficient. |
+| EC-S | Short paper | The paper is shorter than four pages, including short abstracts or posters. Verify actual page count during full-text screening. |
+| EC-N | No empirical experiment | No empirical evaluation is reported, such as a vision paper, tutorial or unevaluated conceptual proposal. Verify from full text. |
 
 ### 8.4. Search and Record Preparation
 
@@ -231,7 +258,7 @@ Keep all records assessed at Round 2, including exclusions, in `03_final_include
 - `v2_reason`
 - `near_rq`
 
-Complete `near_rq` only for Round 2 INCLUDE records using verified PICO element codes (e.g., `P I O`). An unpublished preprint that fails IC-T but matches at least three PICO elements should be flagged separately as a potential counter-evidence candidate.
+Complete `near_rq` only for Round 2 INCLUDE records using verified PICO element codes (e.g., `P I O`). For SP27-W4-05, match P to black-box REST API test generation driven by requirements/specifications/constraints; I to equivalence partitioning involving invalid input classes; C to a valid-only EP baseline; and O to requirement-based mutation score. Record related but non-identical techniques and metrics in the Evidence Table, not as exact PICO matches. An unpublished preprint that fails IC-T but matches at least three PICO elements should be flagged separately as a potential counter-evidence candidate.
 
 ### 8.9. Screening Decision Rules
 
