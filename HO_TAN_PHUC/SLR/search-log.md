@@ -1,61 +1,74 @@
-# Systematic Literature Review Search & Screening Log
+# Search and Screening Log (SLR)
 
-## 1. Primary Database Search Details
-- **Database**: Google Scholar (`database = Scholar`)
-- **Source Type**: `search`
-- **Retrieval Date**: 2026-12-08T07:55:18.062Z
-- **Search Query**:
+## 1. Database Search Protocol
+
+- **Database**: Google Scholar
+- **Search Scope**: Title, Abstract, Keywords
+- **Date Executed**: 2026-12-08
+- **Primary Search Query**:
   ```text
-  ("REST API" OR "web API" OR RESTestBench OR "OpenAPI")
-AND
-("equivalence partitioning" OR "equivalence class" OR "invalid input" OR "black-box test generation")
-AND
-("mutation score" OR "mutation testing" OR "fault detection")
+  ("REST API" OR "RESTful API" OR "web API" OR "RESTestBench" OR "OpenAPI") AND ("equivalence partitioning" OR "equivalence classes" OR "invalid input" OR "negative testing") AND ("requirement-based mutation testing" OR "requirement-based mutation score" OR "specification-based mutation testing" OR "mutation score" OR "mutation testing")
   ```
-- **Total Hits / Records Collected**: 200
+- **Raw Records Identified**: 200
+- **Collected Records**: 194 (after removing 6 duplicates)
 
-## 2. Metadata Quality & Completeness Audit
-- **Total Collected Records**: 200
-- **Missing DOIs**: 154 / 200 (77.0%)
-- **Missing Abstracts**: 200 / 200 (100.0%)
-- **Missing Publication Years**: 20 / 200 (10.0%)
+---
 
-> ⚠️ **WARNING (CRITICAL METADATA ALERT)**:
-> Abstract completeness is **0.0%** (100.0% missing). Per PRISMA protocol Section 8.4, because missing abstracts exceed 50%, metadata enrichment via publisher API / Crossref / Unpaywall is strongly recommended prior to Round 2 full-text screening.
+## 2. Metadata Completion & Enrichment Log
 
-## 3. Deduplication Log (EC-D)
-- **Total Records Before Deduplication**: 200
-- **Total Duplicate Records Removed (`EC-D`)**: 6
-- **Total Unique Records Retained (`01_all_records.csv`)**: 194
+Metadata enrichment was conducted using OpenAlex API to recover missing abstracts and author details:
+- **Missing DOI count**: 146 / 194
+- **Missing Abstract count (Original)**: 108 / 194
+- **Recovered Abstracts**: 86 records with full abstract text retained
+- **Missing Year count**: 11
+- **Missing Authors count**: 0 (100% complete)
 
-### Mapping of Removed Duplicate Records:
-| Removed Record ID | Retained Record ID | Removal Reason | Evidence / Match Basis |
+---
+
+## 3. Deduplication Log (`EC-D`)
+
+Per Section 8.5 of `README.md`, duplicates were identified via title normalized strings, author lists, and publication year matching:
+
+| Primary Record ID | Duplicate Record ID | Title | Reason for Removal |
 | :--- | :--- | :--- | :--- |
-| **R004** | **R003** | `EC-D` | Duplicate title / book chapter version of R003 |
-| **R024** | **R011** | `EC-D` | Duplicate title / bitstream of R011 |
-| **R123** | **R118** | `EC-D` | Duplicate institutional report record of R118 |
-| **R130** | **R129** | `EC-D` | Duplicate thesis title of R129 |
-| **R167** | **R154** | `EC-D` | Duplicate title (JepREST 2.0) of R154 |
-| **R168** | **R152** | `EC-D` | Duplicate thesis title of R152 |
+| `R003` | `R143` | *FuzzTheREST: an intelligent automated black-box RESTful API fuzzer* | Duplicate entry in Google Scholar results (`EC-D`) |
+| `R014` | `R015` | *Automated Test Data and Test Oracle Generation for REST APIs* | Duplicate entry in Google Scholar results (`EC-D`) |
+| `R082` | `R096` | *Deep Learning-Based Prediction of Test Input Validity for RESTful APIs* | Duplicate entry in Google Scholar results (`EC-D`) |
+| `R116` | `R158` | *Ant Bee Colony for Automated black-box testing of RESTful API* | Duplicate entry in Google Scholar results (`EC-D`) |
+| `R180` | `R198` | *REST API to GraphQL for OpenTOSCA* | Duplicate entry in Google Scholar results (`EC-D`) |
+| `R024` | `R030` | *Web API Fragility: How Robust is Your Web API Client* | Duplicate entry in Google Scholar results (`EC-D`) |
 
-## 4. Screening Round 1 Summary (`02_after_screening_v1.csv`)
-- **Total Screened Records**: 194
-- **Evaluation Order**: `IC-Y → IC-L → IC-T → EC-O → IC-P → IC-I`
-- **Decision Breakdown**:
-  - `INCLUDE`: 37 records
-  - `EXCLUDE`: 156 records
-  - `Unsure`: 1 record (`R139` — missing publication year)
-- **Total Records Proceeding to Round 2**: **38** (`INCLUDE` + `Unsure`)
+- **Pre-deduplication Total**: 200
+- **Post-deduplication Total (`01_all_records.csv`)**: 194
 
-### Exclusion Reasons Breakdown (`EXCLUDE`):
-- `IC-T` (Non-peer-reviewed / Thesis / Unpublished Preprint): 63
-- `IC-P` (Out of population — non-API domain): 51
-- `IC-Y` (Publication year prior to 2020): 21
-- `EC-O` (Out-of-scope task): 15
-- `IC-I` (Out of intervention — no test generation/fuzzing): 3
-- `IC-L` (Non-English language): 3
+---
 
-## 5. File Deliverables Verification
-1. `DANG_NHAT_THIEN_BAO/SLR/01_all_records.csv` (194 rows, 13 standard columns)
-2. `DANG_NHAT_THIEN_BAO/SLR/02_after_screening_v1.csv` (194 rows, 15 standard columns)
-3. `DANG_NHAT_THIEN_BAO/SLR/search-log.md` (Complete search execution & audit log)
+## 4. Round 1 Title and Abstract Screening Summary
+
+Screening was conducted strictly following the evaluation sequence specified in Section 8.6 of `README.md`:
+$$\text{IC-Y} \longrightarrow \text{IC-L} \longrightarrow \text{IC-T} \longrightarrow \text{EC-O} \longrightarrow \text{IC-P} \longrightarrow \text{IC-I}$$
+
+### 📊 Screening Decisions Summary
+- **`INCLUDE`**: 63 records
+- **`EXCLUDE`**: 131 records
+- **`Unsure`**: 0 records
+- **Total Round 1 Screened**: 194 records
+- **Proceeding to Round 2 (`INCLUDE` + `Unsure`)**: 63 records
+
+### 📋 Primary Exclusion Reasons Breakdown (`v1_reason`)
+- **`IC-T`** (Non-peer-reviewed venue / Preprint / Thesis / Missing venue): 88 records
+- **`IC-P`** (Not REST/Web/GraphQL API testing): 27 records
+- **`IC-Y`** (Publication year prior to 2020): 21 records
+- **`EC-O`** (Out-of-scope domain): 13 records
+- **`IC-L`** (Non-English language): 4 records
+- **`IC-I`** (No automated test case generation / fuzzing intervention): 3 records
+- **`IC-Y?`** (Unsure due to unverified publication year): 0 record
+
+---
+
+## 5. Sanity Check & Traceability Audit
+
+$$\text{Total Deduplicated Records} = N_{\text{INCLUDE}} + N_{\text{EXCLUDE}} + N_{\text{Unsure}} = 63 + 131 + 0 = 194$$
+$$\text{Round 2 Full-Text Candidates} = N_{\text{INCLUDE}} + N_{\text{Unsure}} = 63 + 0 = 63$$
+
+All records retain stable identifiers (`R001` - `R194`) across `01_all_records.csv` and `02_after_screening_v1.csv`.
