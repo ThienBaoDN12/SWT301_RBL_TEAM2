@@ -76,6 +76,9 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 
 ## 6. File đã xuất
 
+- Cấu trúc file theo hướng dẫn của cô (2026-12-10): `01_all_records.csv` = tất cả bản ghi kèm quyết định vòng 1 (`v1_decision` INCLUDE/EXCLUDE); `02_after_screening_v1.csv` = các bản ghi đọc toàn văn kèm `v2_decision`; `03_final_included.csv` = chỉ các bài INCLUDE cuối cùng. Snowballing là một bộ 01/02/03 riêng trong thư mục `SNOWBALL/`.
+- Lần xuất đầu (2026-12-07):
+
 - `SLR_papers_2026-12-07.xls`: 80 bản ghi sau bỏ trùng, đúng định dạng file mẫu (14 cột).
 - `00_raw_records.csv`: 80 bản ghi trước bỏ trùng, 13 cột chuẩn, UTF-8 có BOM.
 - `01_all_records.csv`: 80 bản ghi sau bỏ trùng, 13 cột chuẩn, UTF-8 có BOM.
@@ -84,16 +87,16 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 
 - (không có)
 
-## 9. Lọc vòng 1 (title + abstract + metadata)
+## 9. Lọc vòng 1 (title + abstract + metadata) → ghi trong `01_all_records.csv`
 
-- Ngày: 2026-12-09 (làm lại theo README cập nhật ngày 2026-12-09 của nhóm trưởng, mục 8.1, 8.2, 8.3, 8.6, 8.9; thay cho lần lọc thử ngày 2026-12-07).
-- Công cụ: NotebookLM (chỉ là gợi ý; người làm chịu trách nhiệm xem lại). Nguồn đưa vào: `README.md` mới và `01_all_records.csv` (80 bản ghi). Prompt của nhóm trưởng, thêm yêu cầu trả cột `v1_evidence` (trích nguyên văn) và `v1_explanation`. Chạy theo lô 20 bản ghi.
+- Ngày: 2026-12-09 (làm lại theo README cập nhật ngày 2026-12-09 của nhóm trưởng, mục 8.1, 8.2, 8.3, 8.6, 8.9); chuyển sang cấu trúc file mới ngày 2026-12-10.
+- Công cụ: NotebookLM (chỉ là gợi ý; người làm chịu trách nhiệm xem lại). Nguồn đưa vào: `README.md` và 80 bản ghi. Chạy theo lô 20 bản ghi, yêu cầu trả `v1_evidence` (trích nguyên văn) và `v1_explanation`.
 - Thứ tự xét: IC-Y → IC-L → IC-T → EC-O → IC-P → IC-I. Không xét IC-E, EC-S, EC-N, EC-A ở vòng này.
-- IC-Y: áp dụng mốc 2017 (người làm xác nhận ngày 2026-12-09 theo thống nhất của nhóm; README ghi đề xuất 2017). Bản ghi trước 2017 bị loại với mã IC-Y vì IC-Y được xét đầu tiên: R003 (2014), R037 FSE 2016 và R053 ASE '16 (hai cuốn kỷ yếu, trước đó ghi IC-T).
-- `v1_reason` chỉ ghi một mã chính; `v1_evidence` là cụm từ trích nguyên văn từ title/abstract/metadata (đã kiểm tra: cả 80 đều có thật trong bản ghi). Với 64 cuốn kỷ yếu, evidence là phần đầu tiêu đề có chữ "Proceedings".
-- Kết quả: 80 bản ghi; INCLUDE 0; Unsure 7 (IC-I?: R001, R004, R005, R009, R019, R025, R034); EXCLUDE 73 (IC-T 62, IC-P 7, IC-Y 3, EC-O 1).
-- Thay đổi so với lần lọc thử 2026-12-07: R011, R018 (RPC blockchain) và R015 (GraphQL) chuyển thành EXCLUDE IC-P vì README mới chỉ nhận nghiên cứu có thành phần REST API; R007, R008 (unit test) chuyển từ EC-O sang IC-P; R002 từ IC-P sang EC-O; R003 vẫn là IC-Y.
-- Chuyển sang vòng 2 (cần full-text): 7 bản ghi Unsure.
+- IC-Y: mốc 2017 (người làm xác nhận ngày 2026-12-09 theo thống nhất của nhóm).
+- Quy tắc quyết định: EXCLUDE khi title/abstract/metadata cho thấy rõ bản ghi vi phạm một tiêu chí; INCLUDE (đi tiếp sang đọc toàn văn) khi bản ghi đạt các tiêu chí hoặc abstract chưa đủ để loại. Không còn nhãn "Unsure" theo yêu cầu của cô; các bản ghi trước đây ghi Unsure nay là INCLUDE ở vòng 1.
+- `v1_reason` chỉ ghi một mã chính; `v1_evidence` là cụm từ trích nguyên văn từ title/abstract/metadata (đã kiểm tra bằng máy: cả 80 câu trích đều có thật trong bản ghi).
+- Kiểm tra lại ngày 2026-12-09 (theo yêu cầu của cô: xem lại các quyết định có thể sai): R007 và R018 chuyển từ EXCLUDE IC-P sang đọc toàn văn vì abstract không đủ để loại (R007: "with a particular focus on domain-driven RESTful API services"; R018: "APIDiffer transforms API specifications into comprehensive test suites").
+- Kết quả vòng 1 (cột `v1_decision` trong 01): **INCLUDE 9** (R001, R004, R005, R007, R009, R018, R019, R025, R034); **EXCLUDE 71** (IC-T 62, IC-P 5, IC-Y 3, EC-O 1).
 
 ## 10. Bổ sung abstract cho 64 cuốn kỷ yếu (2026-12-08)
 
@@ -108,3 +111,64 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
   - Kết quả: OpenAlex chỉ có 3 bài khớp search string (ở tiêu đề, abstract hoặc toàn văn), mỗi bài trong một cuốn: R024 ICSE '26, R047 ASE '22, R071 CCS '24. Cả 3 không có đủ 3 khối của search string trong tiêu đề + abstract nên không giữ. 61 cuốn còn lại không có bài nào khớp.
   - Hai cuốn có DOI 10.5555 (R032 ICSE '23, R078 SC '22) không có trên Crossref; OpenAlex không trả bài nào theo tiền tố DOI này.
   - Kết luận: không có bài mới nào từ bên trong 64 cuốn. `01_all_records.csv` và `02_after_screening_v1.csv` giữ nguyên 80 bản ghi; lần chạy lại cho cùng 80 kết quả ACM (xem kiểm chứng 4.3: 80 → 80, giống nhau).
+
+## 11. Lọc vòng 2 (đọc toàn văn) → `02_after_screening_v1.csv` và `03_final_included.csv`
+
+- Ngày: 2026-12-09. Đầu vào: 9 bản ghi INCLUDE ở vòng 1. Đã tải đủ PDF của 16 bài báo trong 80 kết quả (PDF giữ ở máy, không đưa lên repo vì chưa có quyền chia sẻ, README 8.7).
+- Tiêu chí: xét lại IC-P, IC-I trên toàn văn, sau đó IC-E → EC-S → EC-N → EC-A. IC-I đọc theo nghĩa rộng như cô hướng dẫn: bài có khái niệm của khối I trong search string (equivalence partitioning / equivalence class / invalid input) hoặc cơ chế chia giá trị đầu vào thành nhóm hợp lệ và không hợp lệ cho request gửi tới API.
+- Công cụ:
+  - NotebookLM (2026-12-09): nguồn gồm README, file quy tắc lọc và PDF của 16 bài; yêu cầu trả quyết định + mã + câu trích nguyên văn có số trang.
+  - Người làm (có Claude hỗ trợ đọc PDF) kiểm tra lại từng câu trích với PDF. Lỗi của NotebookLM đã sửa: R018 bị loại IC-P với lý do "chỉ JSON-RPC", nhưng toàn văn ghi các API được kiểm thử "are RESTful APIs rather than JSON-RPC" (p. 111:7); R007 bị loại theo abstract nhưng toàn văn có "Input selection uses equivalence partitioning and boundary value analysis" (p. 3); sai số trang của R001 và R004; câu trích của R025 thiếu chữ "Therefore,".
+- `02_after_screening_v1.csv` (9 dòng, thêm cột `v2_decision`, `v2_reason`, `near_rq`, `v2_evidence`, `v2_explanation`):
+  - INCLUDE 3: R001 (near_rq P I O), R007 (P I O), R018 (P I; đo bằng số lỗi tìm được, không dùng mutation score nên thiếu O).
+  - EXCLUDE 6, đều IC-I: R004, R005, R009, R019, R025, R034 (sinh test bằng search-based/fuzzing/white-box, không có cơ chế chia lớp giá trị hợp lệ/không hợp lệ).
+- `03_final_included.csv`: chỉ 3 bài INCLUDE (R001, R007, R018).
+- Lưu ý: không bài nào trong 3 bài có C (đường cơ sở chỉ dùng lớp hợp lệ); đã kiểm tra trong PDF.
+
+## 12. Snowballing → bộ file riêng `SNOWBALL/01_all_records.csv`, `SNOWBALL/02_after_screening_v1.csv`, `SNOWBALL/03_final_included.csv`
+
+- Cách làm theo hướng dẫn của cô (2026-12-10): chọn 1 seed, đưa **tất cả** tài liệu tham khảo (đi lùi) và các bài trích dẫn seed (đi tới) vào 01, lọc 2 vòng giống phễu chính. Nếu seed cho 0 bài INCLUDE thì chọn seed khác và làm lại; nếu vẫn 0 thì dừng. Hai seed dùng chung một bộ file, phân biệt bằng cột `seed` (DOI của seed), cột `seed_id` (R007 hoặc R001, thêm theo yêu cầu của người làm cho dễ lọc) và cột `query` (ghi số thứ tự tài liệu tham khảo trong PDF của seed).
+- Cột: 01 = 13 cột chuẩn + `seed_id` (ngay sau `seed`) + `v1_decision`, `v1_reason`, `v1_evidence`, `v1_explanation`; 02 = cột của 01 + `v2_decision`, `v2_reason`, `near_rq`, `v2_evidence`, `v2_explanation`; 03 = cột của 02, chỉ dòng INCLUDE. `source` = snowball-back (tài liệu tham khảo) hoặc snowball-fwd (bài trích dẫn seed).
+- Metadata và abstract: OpenAlex (theo `referenced_works` của seed, trường `abstract_inverted_index`), Semantic Scholar khi OpenAlex thiếu abstract, trang của nhà xuất bản/kho mở (Springer, idUS, CEUR) khi cả hai thiếu. Mục web/công cụ/tài liệu không có trên OpenAlex lấy theo danh sách tham khảo của seed (`database` = "Seed reference list"). Khi năm/venue trên OpenAlex khác danh sách tham khảo, dùng theo danh sách tham khảo.
+- Mọi `v1_evidence` đã được kiểm tra bằng máy là có thật trong title + abstract + venue + year + doi của dòng đó.
+
+### 12.1. Chọn seed 1: R007
+
+- Seed: R007, Req2Test (DOI 10.1145/3748522.3780013).
+  - Ứng viên: 3 bài INCLUDE của phễu chính. R001 và R007 có near_rq P I O (3/4), cùng khớp cả I và O; R018 chỉ P I.
+  - Phá hoà theo thứ tự của cô: số citation/năm. Semantic Scholar (xem ngày 2026-12-10): R007 có 3 citation, R001 có 0 (ACM DL: R007 1, R001 0). Cả hai xuất bản 2026 nên R007 = 3 > R001 = 0. Chọn R007.
+  - Lưu ý: cả 3 bài INCLUDE đều xuất bản năm 2026 nên chưa bài nào đạt 10–200 citation; chọn bài tốt nhất theo các tiêu chí còn lại.
+
+### 12.2. Seed R007: kết quả
+
+- Đi lùi: 41 mục trong danh sách tham khảo của PDF seed (Semantic Scholar ghi "48 References" nhưng chỉ hiện 36 mục, nên dùng danh sách trong PDF). Đi tới: 3 bài trích dẫn seed (Semantic Scholar Citations, 2026-12-10). Tất cả 44 mục được đưa vào 01.
+- ID: giữ R081–R087 đã cấp trước đó, các mục còn lại R088–R124.
+- Vòng 1: **INCLUDE 1** (R081, AutoRestTest: công cụ black-box cho REST API, abstract chưa cho biết cách chọn đầu vào); **EXCLUDE 43**: IC-Y 17, IC-P 13, EC-O 7, IC-T 4, EC-D 2 (tham khảo [11] trùng [10]; [12] là gói dữ liệu Zenodo của chính seed).
+  - R106 (tham khảo [24], Computer Standards & Interfaces): trang ScienceDirect bị chặn với công cụ; abstract do người làm chép từ ScienceDirect ngày 2026-12-10 → EXCLUDE IC-P.
+- Vòng 2: R081 → EXCLUDE IC-I. Bộ mutator chỉ sinh request không hợp lệ một cách ngẫu nhiên: "The mutator’s purpose is to generate invalid requests to uncover unexpected behaviors (e.g., 500 responses)." (p. 7).
+- Kết quả seed R007: **0 bài INCLUDE** → chọn seed tiếp theo.
+
+### 12.3. Seed R001: kết quả
+
+- Seed 2: R001, Black-Box Mutation Testing of Web APIs (DOI 10.1145/3861082), bài INCLUDE còn lại có near_rq P I O.
+- Đi lùi: 87 mục trong danh sách tham khảo của PDF seed (OpenAlex `referenced_works` có 63 mục, 61 tra được; các mục còn lại là trang web, công cụ, tài liệu). Đi tới: 0 bài trích dẫn R001 (OpenAlex cited_by_count 0, Semantic Scholar 0, ngày 2026-12-10).
+- ID: R125–R211, theo thứ tự tài liệu tham khảo (record_id = R(124 + số tham khảo), ví dụ tham khảo [53] là R177).
+- Vòng 1: **INCLUDE 7**: R143 [19], R147 [23], R177 [53], R178 [54], R179 [55], R198 [74], R204 [80]. **EXCLUDE 80**: IC-I 26, IC-T 24, IC-Y 13, IC-P 8, EC-O 5, EC-D 3 ([6] = R025, [87] = R009 của phễu chính; [45] = R081 của seed R007), IC-L 1 ([77] tiếng Tây Ban Nha, JISBD 2022).
+  - R198 [74] APIACE: không tìm được abstract (xem vòng 2), theo quy tắc của cô thiếu abstract thì không loại ở vòng 1.
+- Vòng 2 (đọc toàn văn):
+  - R177 [53] RESTest ICSOC 2020, R178 [54] RESTest ISSTA 2021, R179 [55] Online testing FSE 2022: đọc bản mở trên kho idUS (Universidad de Sevilla) → **INCLUDE, near_rq P I**. Cả 3 chia request thành hợp lệ (nominal) và không hợp lệ (faulty, mong đợi lỗi 4XX); kết quả đo bằng số lỗi/bug, không phải mutation score (thiếu O); không có đường cơ sở chỉ dùng lớp hợp lệ (thiếu C).
+  - R198 [74]: **EXCLUDE EC-A**. DOI 10.1109/ICSA53651.2022.00025 trong danh sách tham khảo không được đăng ký ở doi.org (responseCode 100); không có trên Crossref, OpenAlex, Semantic Scholar (2026-12-10).
+  - R143 [19] STVR 2022, R204 [80] RESTTESTGEN ICST 2020, R147 [23] EDOC 2018: **EXCLUDE EC-A (tạm thời)**. Bản của nhà xuất bản (Wiley/IEEE) phải trả phí; OpenAlex và Semantic Scholar ghi "closed"; trên kho IRIS Verona, [19] có stvr2022.pdf và main.pdf (pre-print), [80] có main.pdf (post-print) nhưng đều "Accesso ristretto", chỉ người dùng được cấp quyền mới mở được (người làm kiểm tra trên trình duyệt, 2026-12-10); [23] không có bản trên kho nào. Có thể bấm "Richiedi una copia" để xin tác giả; nếu nhận được PDF sẽ đọc và cập nhật.
+- Kết quả seed R001: **3 bài INCLUDE** (R177, R178, R179) → dừng snowballing.
+
+### 12.4. Bảng tổng hợp snowballing
+
+| Seed (DOI) | Hướng | Số mục | Thêm vào 01 | INCLUDE vòng 1 | Đọc toàn văn (02) | Include cuối (03) |
+|---|---|---|---|---|---|---|
+| R007 (10.1145/3748522.3780013) | backward | 41 | 41 | 1 | 1 | 0 |
+| R007 (10.1145/3748522.3780013) | forward | 3 | 3 | 0 | 0 | 0 |
+| R001 (10.1145/3861082) | backward | 87 | 87 | 7 | 7 | 3 |
+| R001 (10.1145/3861082) | forward | 0 | 0 | 0 | 0 | 0 |
+| **Tổng** | | **131** | **131** | **8** | **8** | **3** |
+
+- Công cụ AI đã dùng: Claude (2026-12-10). Việc đã làm: lấy metadata/abstract qua OpenAlex, Semantic Scholar, idUS, CEUR; đề xuất quyết định vòng 1 và vòng 2 kèm câu trích; đọc toàn văn bản mở của [53], [54], [55] (idUS) và [82] (CEUR). Người làm đã xem lại và quyết định từng bài.
