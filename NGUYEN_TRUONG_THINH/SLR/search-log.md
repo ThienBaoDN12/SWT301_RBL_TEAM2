@@ -153,11 +153,10 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 - Seed 2: R001, Black-Box Mutation Testing of Web APIs (DOI 10.1145/3861082), bài INCLUDE còn lại có near_rq P I O.
 - Đi lùi: 87 mục trong danh sách tham khảo của PDF seed (OpenAlex `referenced_works` có 63 mục, 61 tra được; các mục còn lại là trang web, công cụ, tài liệu). Đi tới: 0 bài trích dẫn R001 (OpenAlex cited_by_count 0, Semantic Scholar 0, ngày 2026-12-10).
 - ID: R125–R211, theo thứ tự tài liệu tham khảo (record_id = R(124 + số tham khảo), ví dụ tham khảo [53] là R177).
-- Vòng 1: **INCLUDE 7**: R143 [19], R147 [23], R177 [53], R178 [54], R179 [55], R198 [74], R204 [80]. **EXCLUDE 80**: IC-I 26, IC-T 24, IC-Y 13, IC-P 8, EC-O 5, EC-D 3 ([6] = R025, [87] = R009 của phễu chính; [45] = R081 của seed R007), IC-L 1 ([77] tiếng Tây Ban Nha, JISBD 2022).
-  - R198 [74] APIACE: không tìm được abstract (xem vòng 2), theo quy tắc của cô thiếu abstract thì không loại ở vòng 1.
+- Vòng 1: **INCLUDE 6**: R143 [19], R147 [23], R177 [53], R178 [54], R179 [55], R204 [80]. **EXCLUDE 81**: IC-I 26, IC-T 25, IC-Y 13, IC-P 8, EC-O 5, EC-D 3 ([6] = R025, [87] = R009 của phễu chính; [45] = R081 của seed R007), IC-L 1 ([77] tiếng Tây Ban Nha, JISBD 2022).
+  - R198 [74] APIACE → EXCLUDE IC-T: DOI 10.1109/ICSA53651.2022.00025 trong danh sách tham khảo không được đăng ký ở doi.org (responseCode 100); không có trên Crossref, OpenAlex, Semantic Scholar (2026-12-10). Không xác minh được đây là một bài báo có thật nên người làm quyết định loại ngay ở vòng 1 theo IC-T (2026-12-10), thay vì đưa sang vòng 2.
 - Vòng 2 (đọc toàn văn):
   - R177 [53] RESTest ICSOC 2020, R178 [54] RESTest ISSTA 2021, R179 [55] Online testing FSE 2022: đọc bản mở trên kho idUS (Universidad de Sevilla) → **INCLUDE, near_rq P I**. Cả 3 chia request thành hợp lệ (nominal) và không hợp lệ (faulty, mong đợi lỗi 4XX); kết quả đo bằng số lỗi/bug, không phải mutation score (thiếu O); không có đường cơ sở chỉ dùng lớp hợp lệ (thiếu C).
-  - R198 [74]: **EXCLUDE EC-A**. DOI 10.1109/ICSA53651.2022.00025 trong danh sách tham khảo không được đăng ký ở doi.org (responseCode 100); không có trên Crossref, OpenAlex, Semantic Scholar (2026-12-10).
   - R143 [19] STVR 2022, R204 [80] RESTTESTGEN ICST 2020, R147 [23] EDOC 2018: **EXCLUDE EC-A (tạm thời)**. Bản của nhà xuất bản (Wiley/IEEE) phải trả phí; OpenAlex và Semantic Scholar ghi "closed"; trên kho IRIS Verona, [19] có stvr2022.pdf và main.pdf (pre-print), [80] có main.pdf (post-print) nhưng đều "Accesso ristretto", chỉ người dùng được cấp quyền mới mở được (người làm kiểm tra trên trình duyệt, 2026-12-10); [23] không có bản trên kho nào. Có thể bấm "Richiedi una copia" để xin tác giả; nếu nhận được PDF sẽ đọc và cập nhật.
 - Kết quả seed R001: **3 bài INCLUDE** (R177, R178, R179) → dừng snowballing.
 
@@ -167,8 +166,8 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 |---|---|---|---|---|---|---|
 | R007 (10.1145/3748522.3780013) | backward | 41 | 41 | 1 | 1 | 0 |
 | R007 (10.1145/3748522.3780013) | forward | 3 | 3 | 0 | 0 | 0 |
-| R001 (10.1145/3861082) | backward | 87 | 87 | 7 | 7 | 3 |
+| R001 (10.1145/3861082) | backward | 87 | 87 | 6 | 6 | 3 |
 | R001 (10.1145/3861082) | forward | 0 | 0 | 0 | 0 | 0 |
-| **Tổng** | | **131** | **131** | **8** | **8** | **3** |
+| **Tổng** | | **131** | **131** | **7** | **7** | **3** |
 
 - Công cụ AI đã dùng: Claude (2026-12-10). Việc đã làm: lấy metadata/abstract qua OpenAlex, Semantic Scholar, idUS, CEUR; đề xuất quyết định vòng 1 và vòng 2 kèm câu trích; đọc toàn văn bản mở của [53], [54], [55] (idUS) và [82] (CEUR). Người làm đã xem lại và quyết định từng bài.

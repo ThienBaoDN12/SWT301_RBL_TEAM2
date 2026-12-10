@@ -42,11 +42,11 @@ PHỄU CHÍNH (SLR/01–03)
  │  Seed 1: R007 (10.1145/3748522.3780013) → 41 tham khảo + 3 trích dẫn → 0 INCLUDE
  │  Seed 2: R001 (10.1145/3861082)         → 87 tham khảo + 0 trích dẫn → 3 INCLUDE → dừng
  │
- │  ┌──────────────────────┐ bỏ trùng 5 ┌──────────────────────┐ V1 loại 118 ┌──────────────────────┐
- │  │ Snowballing: N = 131 ├───────────►│ Sau bỏ trùng: N = 126├────────────►│ Đọc full-text: N = 8 │
+ │  ┌──────────────────────┐ bỏ trùng 5 ┌──────────────────────┐ V1 loại 119 ┌──────────────────────┐
+ │  │ Snowballing: N = 131 ├───────────►│ Sau bỏ trùng: N = 126├────────────►│ Đọc full-text: N = 7 │
  │  │ = số dòng SNOWBALL/01│  (EC-D)    │                      │             │ = số dòng SNOWBALL/02│
  │  └──────────────────────┘            └──────────────────────┘             └──────────┬───────────┘
- │                                                                                     │ V2 loại 5
+ │                                                                                     │ V2 loại 4
  │                                                                                     ▼
  │                                                                          ┌──────────────────────┐
  │                                                                          │ Included snowball    │
@@ -58,7 +58,7 @@ PHỄU CHÍNH (SLR/01–03)
     │ = dòng 03 + dòng SNOWBALL/03                   │
     └────────────────────────────────────────────────┘
 
-Kiểm: 80 − 0 = 80 · 80 − 71 = 9 · 9 − 6 = 3 | 131 − 5 = 126 · 126 − 118 = 8 · 8 − 5 = 3 | 3 + 3 = 6 ✓
+Kiểm: 80 − 0 = 80 · 80 − 71 = 9 · 9 − 6 = 3 | 131 − 5 = 126 · 126 − 119 = 7 · 7 − 4 = 3 | 3 + 3 = 6 ✓
 ```
 
 ## 2. Bảng đối chiếu ô nhập kiểm số PRISMA cá nhân
@@ -73,15 +73,15 @@ Kiểm: 80 − 0 = 80 · 80 − 71 = 9 · 9 − 6 = 3 | 131 − 5 = 126 · 126 �
 | **UU** | Final phễu chính (UU) | `3` | Số dòng trong `03_final_included.csv` (`9 - 6 = 3`) |
 | **SS** | Snowballing thêm vào 01 (SS) | `131` | Số dòng trong `SNOWBALL/01_all_records.csv` (R007: 44, R001: 87) |
 | **S0** | Snowball: bỏ trùng (EC-D) | `5` | Số dòng `v1_reason = EC-D` trong `SNOWBALL/01` |
-| **S1** | Snowball: loại V1 (S1) | `118` | Số dòng `v1_decision = EXCLUDE` trong `SNOWBALL/01`, trừ EC-D (`123 - 5`) |
-| **S2** | Snowball: full-text (S2) | `8` | Số dòng trong `SNOWBALL/02` (`131 - 5 - 118 = 8`) |
-| **S3** | Snowball: loại V2 (S3) | `5` | Số dòng `v2_decision = EXCLUDE` trong `SNOWBALL/02` (IC-I 1, EC-A 4) |
-| **KK** | Included từ snowballing (KK) | `3` | Số dòng trong `SNOWBALL/03_final_included.csv` (`8 - 5 = 3`) |
+| **S1** | Snowball: loại V1 (S1) | `119` | Số dòng `v1_decision = EXCLUDE` trong `SNOWBALL/01`, trừ EC-D (`124 - 5`) |
+| **S2** | Snowball: full-text (S2) | `7` | Số dòng trong `SNOWBALL/02` (`131 - 5 - 119 = 7`) |
+| **S3** | Snowball: loại V2 (S3) | `4` | Số dòng `v2_decision = EXCLUDE` trong `SNOWBALL/02` (IC-I 1, EC-A 3) |
+| **KK** | Included từ snowballing (KK) | `3` | Số dòng trong `SNOWBALL/03_final_included.csv` (`7 - 4 = 3`) |
 | **Tổng** | **Final included tổng** | **`6`** | **`UU + KK = 3 + 3 = 6`** |
 
-Ghi chú: nếu hệ thống chỉ có một ô "loại V1" cho snowball thì nhập `123` (gồm cả 5 bản trùng EC-D). 3 dòng EC-A của R143, R204, R147 là tạm thời (chưa có PDF); nếu tải được PDF thì S3 và KK có thể đổi.
+Ghi chú: nếu hệ thống chỉ có một ô "loại V1" cho snowball thì nhập `124` (gồm cả 5 bản trùng EC-D). 3 dòng EC-A của R143, R204, R147 là tạm thời (chưa có PDF); nếu tải được PDF thì S3 và KK có thể đổi.
 
 ## 3. Kiểm khớp công thức
 * Phễu chính: `80 - 0 = 80` · `80 - 71 = 9` · `9 - 6 = 3`
-* Nhánh snowballing: `131 - 5 = 126` · `126 - 118 = 8` · `8 - 5 = 3`
+* Nhánh snowballing: `131 - 5 = 126` · `126 - 119 = 7` · `7 - 4 = 3`
 * Tổng hợp cuối cùng: `3 + 3 = 6`
