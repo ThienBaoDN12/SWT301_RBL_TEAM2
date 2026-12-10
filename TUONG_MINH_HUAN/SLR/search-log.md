@@ -44,4 +44,16 @@ Missing doi after deduplication: 1 (R008 — no DOI in IEEE export; IEEE URL ret
 Missing abstract after deduplication: 0
 Missing year after deduplication: 0
 
-Round 1 (re-screened on 2026-12-09 against updated README.md Section 8.2): NotebookLM-assisted screening + human verification; 23 EXCLUDE (10 EC-O, 2 IC-P, 11 IC-I), 2 Unsure (IC-I?: R001, R004), 1 INCLUDE (R023). Note: IC-Y (>= 2017) is listed as proposed pending supervisor approval; all 26 records are from 2017–2026, so 0 records were excluded under IC-Y. Security-testing studies (R006, R012, R019) were evaluated past EC-O/IC-P per Section 8.2 and excluded under IC-I. Proceeding to full-text retrieval and Round 2 screening for R001, R004, and R023.
+Round 1 (re-screened on 2026-12-09 against updated README.md Section 8.2; audited on 2026-12-10): NotebookLM-assisted screening + human verification; 22 EXCLUDE (10 EC-O, 1 IC-P [R015], 11 IC-I), 3 Unsure (IC-I?: R001, R004; IC-P?: R020), 1 INCLUDE (R023). Note: IC-Y (>= 2017) is listed as proposed pending supervisor approval; all 26 records are from 2017–2026, so 0 records were excluded under IC-Y. Security-testing studies (R006, R012, R019) were evaluated past EC-O/IC-P per Section 8.2 and excluded under IC-I. During an instructor-requested full-text audit of 11 initially excluded records (R003, R005, R006, R007, R008, R009, R010, R013, R015, R020, R024), 10 were confirmed EXCLUDE while R020 was found to be a Round 1 false negative (its abstract omitted REST API and equivalence-class details) and was promoted to Unsure (`IC-P?`) for formal Round 2 assessment. Proceeding to full-text retrieval and Round 2 screening for R001, R004, R020, and R023 (4 records).
+
+## Full-text retrieval log (Step 5)
+- R001 (DOI: 10.1109/ICSME55016.2022.00068): Unpaywall not found -> retrieved author/open PDF (5 pp.), saved as `papers/Corradini_2022_RestTestGenFramework.pdf` (2026-12-08).
+- R004 (DOI: 10.1109/ICST46399.2020.00024): Unpaywall/UniVr direct URL failed -> retrieved full-text PDF (11 pp.), saved as `papers/Viglianisi_2020_RESTTESTGEN.pdf` (2026-12-08).
+- R020 (DOI: 10.1109/SOSE67019.2025.00009): Retrieved author preprint PDF of published IEEE SOSE 2025 paper (12 pp., `© 2025 IEEE`), saved as `papers/Gregor_2025_TrainTicketBenchmark.pdf` (2026-12-10).
+- R023 (DOI: 10.1109/ICKII58656.2023.10332662): Checked Unpaywall, Google Scholar, NTUT repository, CORE, Semantic Scholar, ResearchGate (paywalled/request-only); pending full-text copy / author request (2026-12-08).
+
+Round 2 (in progress in `03_final_included.csv`, verified 2026-12-09/10 with NotebookLM + manual full-text check): 4 full texts sought (R001, R004, R020, R023); 3 retrieved and assessed, 1 pending retrieval.
+- R001 (5 pp., Table I) -> EXCLUDE (`IC-I`: dictionary/random providers + 3 mutation operators, no EP/input-space partitioning).
+- R004 (11 pp., Tables I–III) -> EXCLUDE (`IC-I`: probabilistic response dictionary/random schema generation + fuzzing + 3 mutation operators, no EP/input-space partitioning).
+- R020 (12 pp., Tables I–V, Figs. 2–3) -> **INCLUDE** (`near_rq = P I`: functional black-box component & integration test suites on 37 TrainTicket REST API microservices using equivalence-class-based selection with valid/invalid classes and defect-based selection; empirical fault analysis of 51 faults across Happy Path, Edge Case, and Syntactic tests).
+- R023 -> Unsure (`EC-A?`: awaiting full-text PDF before Day 4 deadline).
