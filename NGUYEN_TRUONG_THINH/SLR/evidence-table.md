@@ -29,7 +29,7 @@
 
 ### Danh sách PDF đã tải
 
-Đã tải 21 PDF, lưu ở máy trong `PAPERS/`. **Không đưa PDF lên GitHub** theo README nhóm (mục 8.7: không đưa PDF khi chưa có quyền chia sẻ). Ai cần đọc thì mở theo link DOI.
+Đã tải 21 PDF, tất cả nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu cầu của cô, 2026-12-11). Link DOI để đối chiếu bản gốc.
 
 | Bài | Vòng 1 | Vòng 2 | Link |
 |---|---|---|---|
