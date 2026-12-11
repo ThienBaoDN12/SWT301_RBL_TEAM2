@@ -76,7 +76,7 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 
 ## 6. File đã xuất
 
-- Cấu trúc file theo hướng dẫn của cô (2026-12-10): `01_all_records.csv` = tất cả bản ghi kèm quyết định vòng 1 (`v1_decision` INCLUDE/EXCLUDE); `02_after_screening_v1.csv` = các bản ghi đọc toàn văn kèm `v2_decision`; `03_final_included.csv` = chỉ các bài INCLUDE cuối cùng. Snowballing là một bộ 01/02/03 riêng trong thư mục `SNOWBALL/`.
+- Cấu trúc file theo hướng dẫn của cô (2026-12-10): `01_all_records.csv` = tất cả bản ghi kèm quyết định vòng 1 (`v1_decision` INCLUDE/EXCLUDE); `02_after_screening_v1.csv` = các bản ghi đọc toàn văn kèm `v2_decision`; `03_final_included.csv` = chỉ các bài INCLUDE cuối cùng. Snowballing là một bộ 01/02 riêng trong thư mục `SNOWBALL/`. Cập nhật 2026-12-11 (theo cô): chỉ có **một** file `03_final_included.csv` chứa tất cả bài INCLUDE của phễu chính và snowballing; đã gộp và xóa `SNOWBALL/03_final_included.csv`.
 - Lần xuất đầu (2026-12-07):
 
 - `SLR_papers_2026-12-07.xls`: 80 bản ghi sau bỏ trùng, đúng định dạng file mẫu (14 cột).
@@ -122,13 +122,13 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 - `02_after_screening_v1.csv` (9 dòng, thêm cột `v2_decision`, `v2_reason`, `near_rq`, `v2_evidence`, `v2_explanation`):
   - INCLUDE 3: R001 (near_rq P I O), R007 (P I O), R018 (P I; đo bằng số lỗi tìm được, không dùng mutation score nên thiếu O).
   - EXCLUDE 6, đều IC-I: R004, R005, R009, R019, R025, R034 (sinh test bằng search-based/fuzzing/white-box, không có cơ chế chia lớp giá trị hợp lệ/không hợp lệ).
-- `03_final_included.csv`: chỉ 3 bài INCLUDE (R001, R007, R018).
+- `03_final_included.csv`: 3 bài INCLUDE của phễu chính (R001, R007, R018), `source` = search. Từ 2026-12-11 file này chứa thêm 3 bài INCLUDE của snowballing (xem mục 12), tổng 6 dòng.
 - Lưu ý: không bài nào trong 3 bài có C (đường cơ sở chỉ dùng lớp hợp lệ); đã kiểm tra trong PDF.
 
-## 12. Snowballing → bộ file riêng `SNOWBALL/01_all_records.csv`, `SNOWBALL/02_after_screening_v1.csv`, `SNOWBALL/03_final_included.csv`
+## 12. Snowballing → bộ file riêng `SNOWBALL/01_all_records.csv`, `SNOWBALL/02_after_screening_v1.csv`; bài INCLUDE ghi vào file chung `03_final_included.csv`
 
 - Cách làm theo hướng dẫn của cô (2026-12-10): chọn 1 seed, đưa **tất cả** tài liệu tham khảo (đi lùi) và các bài trích dẫn seed (đi tới) vào 01, lọc 2 vòng giống phễu chính. Nếu seed cho 0 bài INCLUDE thì chọn seed khác và làm lại; nếu vẫn 0 thì dừng. Hai seed dùng chung một bộ file, phân biệt bằng cột `seed` (DOI của seed), cột `seed_id` (R007 hoặc R001, thêm theo yêu cầu của người làm cho dễ lọc) và cột `query` (ghi số thứ tự tài liệu tham khảo trong PDF của seed).
-- Cột: 01 = 13 cột chuẩn + `seed_id` (ngay sau `seed`) + `v1_decision`, `v1_reason`, `v1_evidence`, `v1_explanation`; 02 = cột của 01 + `v2_decision`, `v2_reason`, `near_rq`, `v2_evidence`, `v2_explanation`; 03 = cột của 02, chỉ dòng INCLUDE. `source` = snowball-back (tài liệu tham khảo) hoặc snowball-fwd (bài trích dẫn seed).
+- Cột: 01 = 13 cột chuẩn + `seed_id` (ngay sau `seed`) + `v1_decision`, `v1_reason`, `v1_evidence`, `v1_explanation`; 02 = cột của 01 + `v2_decision`, `v2_reason`, `near_rq`, `v2_evidence`, `v2_explanation`; 03 (file chung `SLR/03_final_included.csv`) = cột của 02, chỉ dòng INCLUDE; 3 dòng của phễu chính để trống `seed_id`. `source` = snowball-back (tài liệu tham khảo) hoặc snowball-fwd (bài trích dẫn seed).
 - Metadata và abstract: OpenAlex (theo `referenced_works` của seed, trường `abstract_inverted_index`), Semantic Scholar khi OpenAlex thiếu abstract, trang của nhà xuất bản/kho mở (Springer, idUS, CEUR) khi cả hai thiếu. Mục web/công cụ/tài liệu không có trên OpenAlex lấy theo danh sách tham khảo của seed (`database` = "Seed reference list"). Khi năm/venue trên OpenAlex khác danh sách tham khảo, dùng theo danh sách tham khảo.
 - Mọi `v1_evidence` đã được kiểm tra bằng máy là có thật trong title + abstract + venue + year + doi của dòng đó.
 
