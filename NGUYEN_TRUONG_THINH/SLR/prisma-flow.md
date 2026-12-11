@@ -73,7 +73,7 @@ Kiểm: 80 − 0 = 80 · 80 − 71 = 9 · 9 − 6 = 3 | 131 − 5 = 126 · 126 �
 | **UU** | Final phễu chính (UU) | `3` | Số dòng `source` = search trong `03_final_included.csv` (`9 - 6 = 3`) |
 | **SS** | Snowballing thêm vào 01 (SS) | `131` | Số dòng trong `SNOWBALL/01_all_records.csv` (R007: 44, R001: 87) |
 | **S0** | Snowball: bỏ trùng (EC-D) | `5` | Số dòng `v1_reason = EC-D` trong `SNOWBALL/01` |
-| **S1** | Snowball: loại V1 (S1) | `119` | Số dòng `v1_decision = EXCLUDE` trong `SNOWBALL/01`, trừ EC-D (`124 - 5`) |
+| **S1** | Snowball: loại V1 (S1) | `119` | Số dòng `v1_decision = EXCLUDE` trong `SNOWBALL/01`, trừ EC-D (`124 - 5`): IC-Y 30, IC-T 29, IC-I 26, IC-P 21, EC-O 12, IC-L 1 |
 | **S2** | Snowball: full-text (S2) | `7` | Số dòng trong `SNOWBALL/02` (`131 - 5 - 119 = 7`) |
 | **S3** | Snowball: loại V2 (S3) | `4` | Số dòng `v2_decision = EXCLUDE` trong `SNOWBALL/02` (IC-I 1, EC-A 3) |
 | **KK** | Included từ snowballing (KK) | `3` | Số dòng `source` = snowball-back/snowball-fwd trong `03_final_included.csv` (`7 - 4 = 3`) |
@@ -85,3 +85,20 @@ Ghi chú: nếu hệ thống chỉ có một ô "loại V1" cho snowball thì nh
 * Phễu chính: `80 - 0 = 80` · `80 - 71 = 9` · `9 - 6 = 3`
 * Nhánh snowballing: `131 - 5 = 126` · `126 - 119 = 7` · `7 - 4 = 3`
 * Tổng hợp cuối cùng: `3 + 3 = 6`
+
+## 4. Tiêu chí loại (chú thích mã và số bài bị loại)
+
+Nghĩa của mã tóm tắt theo bảng tiêu chí trong README của nhóm. Số đếm lấy từ cột `v1_reason` (file 01) và `v2_reason` (file 02).
+
+| Mã | Nghĩa | Phễu chính V1 | Phễu chính V2 | Snowball V1 | Snowball V2 |
+|---|---|:---:|:---:|:---:|:---:|
+| IC-Y | Xuất bản trước 2017 | 3 | 0 | 30 | 0 |
+| IC-L | Bài không viết bằng tiếng Anh | 0 | 0 | 1 | 0 |
+| IC-T | Không phải một bài báo riêng lẻ (cả cuốn kỷ yếu, luận văn, preprint, dataset...) | 62 | 0 | 29 | 0 |
+| EC-O | Ngoài phạm vi (phát triển API, debug, sửa lỗi, sinh code, hiệu năng/bảo mật...) | 1 | 0 | 12 | 0 |
+| IC-P | Không phải thiết kế/sinh/đánh giá test hộp đen ở mức REST API | 5 | 0 | 21 | 0 |
+| IC-I | Không dùng EP / phân hoạch miền input hoặc cơ chế tương đương | 0 | 6 | 26 | 1 |
+| EC-D | Trùng lặp (loại khi bỏ trùng, không tính vào V1) | 0 | – | 5 | – |
+| EC-A | Không lấy được full text sau các lần thử hợp lệ có ghi lại | – | 0 | – | 3 |
+| **Tổng** | | **71** | **6** | **119 (+5 EC-D)** | **4** |
+
