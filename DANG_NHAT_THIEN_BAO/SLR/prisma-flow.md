@@ -16,7 +16,7 @@
 | (số dòng source = search trong 01_all_records.csv)                |
 +-------------------------------------------------------------------+
                  |
-                 | Vòng 1 • Title + Abstract
+                 | Vòng 1 • Title + Abstract (INCLUDE / EXCLUDE)
                  +-------------------------------------> +-----------------------------------------------+
                  |                                       | Loại ở Vòng 1: N = 45                         |
                  |                                       | EXCLUDE trong 02_after_screening_v1.csv       |
@@ -24,7 +24,7 @@
                  v                                       +-----------------------------------------------+
 +-------------------------------------------------------------------+
 | Đọc full-text (Phễu chính): N = 24                                |
-| (INCLUDE + Unsure ở V1; dòng source = search trong 03)            |
+| (INCLUDE ở V1; dòng source = search trong 03)                     |
 +-------------------------------------------------------------------+
                  |
                  | Vòng 2 • Full-text
@@ -39,12 +39,12 @@
 +-------------------------------------------------------------------+
         |
         |   Nhánh snowballing riêng (1 lượt từ seed R176, DOI: 10.1109/icst60714.2024.00017)
-        |   +--------------------+   V1 loại 13   +--------------------+   V2 loại 7   +--------------------+
-        |   | Snowballing: N=25 | -------------> | Đọc full-text: N=12| -------------> | Included snowball  |
-        |   | (16 lùi + 9 tiến)  |   (IC-I: 7,     | (chỉ dòng snowball) |   (IC-I: 5,     | (KK): N = 5        |
-        |   +--------------------+    IC-T: 3,     +--------------------+    EC-N: 1,     | (4 lùi + 1 tiến)   |
-        |                             IC-P: 2,                                 EC-O: 1)     +--------------------+
-        |                             EC-O: 1)                                                       |
+        |   +--------------------+   V1 loại 19   +--------------------+   V2 loại 1   +--------------------+
+        |   | Snowballing: N=25 | -------------> | Đọc full-text: N=6 | -------------> | Included snowball  |
+        |   | (16 lùi + 9 tiến)  |   (IC-I: 12,    | (chỉ dòng snowball) |   (EC-N: 1)    | (KK): N = 5        |
+        |   +--------------------+    IC-T: 3,     +--------------------+                | (4 lùi + 1 tiến)   |
+        |                             IC-P: 2,                                             +--------------------+
+        |                             EC-O: 2)
         v                                                                                            v
 +---------------------------------------------------------------------------------------------------------+
 | Final included tổng (UU + KK): 4 + 5 = 9                                                               |
@@ -63,13 +63,13 @@
 | **VV** | Loại V2 (VV) | `20` | Số dòng `source = search`, `v2_decision = EXCLUDE` trong `03` |
 | **UU** | Final phễu chính (UU) | `4` | Số dòng `source = search`, `v2_decision = INCLUDE` trong `03` (`24 - 20 = 4`) |
 | **SS** | Snowballing thêm vào 01 (SS) | `25` | Số dòng `source = snowball-*` trong `01_all_records.csv` (16 lùi + 9 tiến) |
-| **S1** | Snowball: loại V1 (S1) | `13` | Số dòng `source = snowball-*`, `v1_decision = EXCLUDE` trong `02` |
-| **S2** | Snowball: full-text (S2) | `12` | Số dòng `source = snowball-*` trong `03_final_included.csv` (`25 - 13 = 12`) |
-| **S3** | Snowball: loại V2 (S3) | `7` | Số dòng `source = snowball-*`, `v2_decision = EXCLUDE` trong `03` |
-| **KK** | Included từ snowballing (KK) | `5` | Số dòng `source = snowball-*`, `v2_decision = INCLUDE` trong `03` (`12 - 7 = 5`) |
+| **S1** | Snowball: loại V1 (S1) | `19` | Số dòng `source = snowball-*`, `v1_decision = EXCLUDE` trong `02` |
+| **S2** | Snowball: full-text (S2) | `6` | Số dòng `source = snowball-*` trong `03_final_included.csv` (`25 - 19 = 6`) |
+| **S3** | Snowball: loại V2 (S3) | `1` | Số dòng `source = snowball-*`, `v2_decision = EXCLUDE` trong `03` |
+| **KK** | Included từ snowballing (KK) | `5` | Số dòng `source = snowball-*`, `v2_decision = INCLUDE` trong `03` (`6 - 1 = 5`) |
 | **Tổng** | **Final included tổng** | **`9`** | **`UU + KK = 4 + 5 = 9`** (tổng dòng `INCLUDE` trong `03_final_included.csv`) |
 
 ## 3. Kiểm khớp công thức
 * Phễu chính: `300 - 231 = 69` · `69 - 45 = 24` · `24 - 20 = 4`
-* Nhánh snowballing: `25 - 13 = 12` · `12 - 7 = 5`
+* Nhánh snowballing: `25 - 19 = 6` · `6 - 1 = 5`
 * Tổng hợp cuối cùng: `4 + 5 = 9`

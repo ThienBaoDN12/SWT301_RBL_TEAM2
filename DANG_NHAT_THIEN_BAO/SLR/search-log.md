@@ -69,6 +69,7 @@ Initial A–F title/abstract pilot: 0,0,0,0,2,0 hits (user screenshot); exact ti
 
 ## 3. Primary Search Screening Summary (`source = search`)
 
+- **Screening rule:** Binary decision (`INCLUDE` / `EXCLUDE` only; any uncertain records at Round 1 are resolved directly as `EXCLUDE`).
 - **Round 1 (`02_after_screening_v1.csv`):** 69 screened $\rightarrow$ **45 `EXCLUDE`** (`IC-L`: 23, `EC-O`: 10, `IC-P`: 8, `IC-T`: 3, `EC-N`: 1), **24 `INCLUDE`** (`WW = 24`).
 - **Round 2 (`03_final_included.csv`):** 24 full-text assessed $\rightarrow$ **20 `EXCLUDE`** (`IC-I`: 20), **4 `INCLUDE`** (`UU = 4`: `R049`, `R122`, `R153`, `R176`).
 
@@ -90,8 +91,8 @@ Initial A–F title/abstract pilot: 0,0,0,0,2,0 hits (user screenshot); exact ti
 | `10.1109/icst60714.2024.00017` | 1 | tiến | 36 (33 mới, 3 trùng `EC-D`) | 9 | 1 |
 
 - **Snowballing Screening Summary (`R228`–`R252`, `SS = 25`):**
-  - **Round 1 (`02_after_screening_v1.csv`):** 13 `EXCLUDE` (`IC-I`: 7, `IC-T`: 3, `IC-P`: 2, `EC-O`: 1), 6 `INCLUDE` (`R230`, `R231`, `R232`, `R235`, `R240`, `R246`), 6 `Unsure` (`R239`, `R241`, `R242`, `R248`, `R249`, `R252`) $\rightarrow$ **12** proceeding to Round 2 (`S2 = 12`).
-  - **Round 2 (`03_final_included.csv`):** 7 `EXCLUDE` (`IC-I`: 5, `EC-N`: 1, `EC-O`: 1), **5 `INCLUDE`** (`KK = 5`: `R230`, `R231`, `R232`, `R235` from backward; `R246` from forward).
+  - **Round 1 (`02_after_screening_v1.csv`):** 19 `EXCLUDE` (`IC-I`: 12, `IC-T`: 3, `IC-P`: 2, `EC-O`: 2; all `Unsure` candidates resolved directly to `EXCLUDE`), **6 `INCLUDE`** (`R230`, `R231`, `R232`, `R235`, `R240`, `R246`) $\rightarrow$ **6** proceeding to Round 2 (`S2 = 6`).
+  - **Round 2 (`03_final_included.csv`):** 1 `EXCLUDE` (`R240`: `EC-N`), **5 `INCLUDE`** (`KK = 5`: `R230`, `R231`, `R232`, `R235` from backward; `R246` from forward).
 
 ---
 
