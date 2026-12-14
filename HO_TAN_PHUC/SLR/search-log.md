@@ -1,74 +1,59 @@
 # Search and Screening Log (SLR)
 
 ## 1. Database Search Protocol
-
-- **Database**: Google Scholar
-- **Search Scope**: Title, Abstract, Keywords
-- **Date Executed**: 2026-12-08
-- **Primary Search Query**:
-  ```text
-  ("REST API" OR "RESTful API" OR "web API" OR "RESTestBench" OR "OpenAPI") AND ("equivalence partitioning" OR "equivalence classes" OR "invalid input" OR "negative testing") AND ("requirement-based mutation testing" OR "requirement-based mutation score" OR "specification-based mutation testing" OR "mutation score" OR "mutation testing")
-  ```
-- **Raw Records Identified**: 200
-- **Collected Records**: 194 (after removing 6 duplicates)
+- **Database**: Google Scholar (cột `database` ghi `Scholar` ở `01_all_records.csv` và `Google Scholar` ở `02_after_screening_v1.csv`, `03_final_included.csv`)
+- **Search Scope**: Title, Abstract, Keywords / Search Query records
+- **Date Executed**: 2026-12-08 (theo cột `retrieved_date` trong dữ liệu: `2026-12-08T07:55:18.062Z`)
+- **Primary Search Queries**: Trích từ cột `query` trong dữ liệu (`01_all_records.csv`, `02_after_screening_v1.csv`, `03_final_included.csv`):
+  1. `("REST API" OR "web API" OR RESTestBench OR "OpenAPI") AND ("equivalence partitioning" OR "equivalence class" OR "invalid input" OR "black-box test generation") AND ("mutation score" OR "mutation testing" OR "fault detection")`
+  2. Các biến thể truy vấn khác ghi nhận trong cột `query` của bộ dữ liệu hiện tại
+- **Raw Records Identified**: `[Chưa có trong bộ CSV hiện tại]`
+- **Collected / Current Records (`01_all_records.csv`)**: 181
 
 ---
 
 ## 2. Metadata Completion & Enrichment Log
-
-Metadata enrichment was conducted using OpenAlex API to recover missing abstracts and author details:
-- **Missing DOI count**: 146 / 194
-- **Missing Abstract count (Original)**: 108 / 194
-- **Recovered Abstracts**: 86 records with full abstract text retained
-- **Missing Year count**: 11
-- **Missing Authors count**: 0 (100% complete)
+Kiểm toán chất lượng metadata trên tệp `01_all_records.csv` (**181** bản ghi độc bản, `record_id` từ `R002` đến `R200`, không còn liên tục sau dọn dữ liệu):
+- **Missing DOI count (`doi`)**: 149 / 181 (82.32%)
+- **Missing Abstract count (`abstract`)**: 114 / 181 (62.98%)
+- **Missing Year count (`year`)**: 15 / 181 (8.29%)
+- **Missing Authors count (`authors`)**: 0 / 181 (0.00% — đầy đủ 100%)
 
 ---
 
 ## 3. Deduplication Log (`EC-D`)
-
-Per Section 8.5 of `README.md`, duplicates were identified via title normalized strings, author lists, and publication year matching:
-
-| Primary Record ID | Duplicate Record ID | Title | Reason for Removal |
-| :--- | :--- | :--- | :--- |
-| `R003` | `R143` | *FuzzTheREST: an intelligent automated black-box RESTful API fuzzer* | Duplicate entry in Google Scholar results (`EC-D`) |
-| `R014` | `R015` | *Automated Test Data and Test Oracle Generation for REST APIs* | Duplicate entry in Google Scholar results (`EC-D`) |
-| `R082` | `R096` | *Deep Learning-Based Prediction of Test Input Validity for RESTful APIs* | Duplicate entry in Google Scholar results (`EC-D`) |
-| `R116` | `R158` | *Ant Bee Colony for Automated black-box testing of RESTful API* | Duplicate entry in Google Scholar results (`EC-D`) |
-| `R180` | `R198` | *REST API to GraphQL for OpenTOSCA* | Duplicate entry in Google Scholar results (`EC-D`) |
-| `R024` | `R030` | *Web API Fragility: How Robust is Your Web API Client* | Duplicate entry in Google Scholar results (`EC-D`) |
-
-- **Pre-deduplication Total**: 200
-- **Post-deduplication Total (`01_all_records.csv`)**: 194
+- **Pre-deduplication Total**: `[Chưa có trong bộ CSV hiện tại]`
+- **Removed Duplicates (`EC-D`)**: `[Chưa có trong bộ CSV hiện tại]`
+- **Post-deduplication / Current Total (`01_all_records.csv` & `02_after_screening_v1.csv`)**: 181
 
 ---
 
 ## 4. Round 1 Title and Abstract Screening Summary
+Kết quả sàng lọc Vòng 1 trên `02_after_screening_v1.csv` (**181** bản ghi):
+- **`INCLUDE` (`v1_decision`)**: 0 records (0.00%)
+- **`EXCLUDE` (`v1_decision`)**: 181 records (100.00%)
+- **`Unsure` (`v1_decision`)**: 0 records (0.00%)
+- **Total Round 1 Screened**: 181 records
 
-Screening was conducted strictly following the evaluation sequence specified in Section 8.6 of `README.md`:
-$$\text{IC-Y} \longrightarrow \text{IC-L} \longrightarrow \text{IC-T} \longrightarrow \text{EC-O} \longrightarrow \text{IC-P} \longrightarrow \text{IC-I}$$
-
-### 📊 Screening Decisions Summary
-- **`INCLUDE`**: 63 records
-- **`EXCLUDE`**: 131 records
-- **`Unsure`**: 0 records
-- **Total Round 1 Screened**: 194 records
-- **Proceeding to Round 2 (`INCLUDE` + `Unsure`)**: 63 records
-
-### 📋 Primary Exclusion Reasons Breakdown (`v1_reason`)
-- **`IC-T`** (Non-peer-reviewed venue / Preprint / Thesis / Missing venue): 88 records
-- **`IC-P`** (Not REST/Web/GraphQL API testing): 27 records
-- **`IC-Y`** (Publication year prior to 2020): 21 records
-- **`EC-O`** (Out-of-scope domain): 13 records
-- **`IC-L`** (Non-English language): 4 records
-- **`IC-I`** (No automated test case generation / fuzzing intervention): 3 records
-- **`IC-Y?`** (Unsure due to unverified publication year): 0 record
+Phân bố lý do loại bỏ Vòng 1 (`v1_reason`, gom theo mã chính):
+- **`IC-T`**: 75 records (41.44%)
+- **`IC-P`**: 52 records (28.73%)
+- **`IC-DOI`**: 27 records (14.92%)
+- **`IC-Y`**: 21 records (11.60%)
+- **`IC-I`**: 5 records (2.76%)
+- **`EC-O`**: 1 record (0.55%)
 
 ---
 
-## 5. Sanity Check & Traceability Audit
+## 5. Round 2 Full-Text Cross-Check (`03_final_included.csv`)
+Đối chiếu với `03_final_included.csv` (**18** bản ghi):
+- **`INCLUDE` (`v2_decision = INCLUDE`)**: 9 records (`R049`, `R054`, `R115`, `R120`, `R142`, `R144`, `R145`, `R157`, `R176`)
+- **`EXCLUDE` (`v2_decision = EXCLUDE`)**: 9 records (`IC-I`: 4, `IC-Y`: 3, `EC-O`: 2)
 
-$$\text{Total Deduplicated Records} = N_{\text{INCLUDE}} + N_{\text{EXCLUDE}} + N_{\text{Unsure}} = 63 + 131 + 0 = 194$$
-$$\text{Round 2 Full-Text Candidates} = N_{\text{INCLUDE}} + N_{\text{Unsure}} = 63 + 0 = 63$$
+---
 
-All records retain stable identifiers (`R001` - `R194`) across `01_all_records.csv` and `02_after_screening_v1.csv`.
+## 6. Sanity Check & Traceability Audit
+- Tổng bản ghi sàng lọc Vòng 1 (`02_after_screening_v1.csv`): `0 (INCLUDE) + 181 (EXCLUDE) + 0 (Unsure) = 181`.
+- Tổng lý do loại bỏ Vòng 1 (`v1_reason`): `75 (IC-T) + 52 (IC-P) + 27 (IC-DOI) + 21 (IC-Y) + 5 (IC-I) + 1 (EC-O) = 181`.
+- Tổng bản ghi ở `03_final_included.csv`: `9 (INCLUDE) + 9 (EXCLUDE) = 18`.
+- Tổng lý do loại ở Vòng 2 (`v2_reason`): `4 (IC-I) + 3 (IC-Y) + 2 (EC-O) = 9`.
