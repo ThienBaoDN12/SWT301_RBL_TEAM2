@@ -1,37 +1,37 @@
-# Evidence table — Nguyễn Trường Thịnh (SE194340)
+# Evidence table — Nguyen Truong Thinh (SE194340)
 
-**RQ (SP27-W4-05):** Trên 20 requirement của RESTestBench, thêm lớp tương đương *không hợp lệ* vào EP có làm tăng *requirements-based mutation score* so với EP chỉ có lớp hợp lệ không?
+**RQ (SP27-W4-05):** On a 20-requirement subset of RESTestBench, does adding *invalid* equivalence classes to EP increase the *requirements-based mutation score* compared with valid-only EP?
 
-| PICO | Giá trị trong RQ |
+| PICO | Value in the RQ |
 |---|---|
-| **P** | Sinh test hộp đen cho REST API từ requirement + đặc tả OpenAPI |
-| **I** | EP có cả lớp hợp lệ và không hợp lệ, một đại diện mỗi lớp, sinh bằng script |
-| **C** | EP chỉ có lớp hợp lệ, cùng script và đặc tả, không dùng AI |
-| **O** | Requirements-based mutation score trên RESTestBench |
+| **P** | Black-box test generation for REST APIs from requirements + OpenAPI specification |
+| **I** | EP with both valid and invalid classes, one representative per class, script-generated |
+| **C** | EP with valid classes only, same script and specification, no AI |
+| **O** | Requirements-based mutation score on RESTestBench |
 
-**Quy ước:** `N/A` = bài không có thông tin này; `Không so` = bài không có đối chứng. Cột *Gần RQ* chép từ cột `near_rq` của `03_final_included.csv`.
+**Conventions:** `N/A` = the paper does not report this information; `No comparison` = the paper has no comparator. The *Near RQ* column is copied from the `near_rq` column of `03_final_included.csv`.
 
 ---
 
-## 1. Số bài qua từng bước
+## 1. Papers per stage
 
-| Nhánh | Bản ghi ban đầu | Sau bỏ trùng | Giữ sau vòng 1 (đọc abstract) | Giữ sau vòng 2 (đọc toàn văn) |
+| Branch | Initial records | After deduplication | Kept after round 1 (abstract) | Kept after round 2 (full text) |
 |---|:---:|:---:|:---:|:---:|
-| Tìm kiếm ACM | 80 | 80 | 9 | **3** (R001, R007, R018) |
-| Snowballing seed R007 (41 tham khảo + 3 trích dẫn) | 44 | — | 1 | **0** |
-| Snowballing seed R001 (87 tham khảo + 0 trích dẫn) | 87 | — | 6 | **3** (R177, R178, R179) |
-| Snowballing (cả 2 seed) | 131 | 126 (loại 5 trùng) | 7 | **3** |
-| **Tổng giữ lại** | | | | **6 bài** |
+| ACM search | 80 | 80 | 9 | **3** (R001, R007, R018) |
+| Snowballing seed R007 (41 references + 3 citations) | 44 | — | 1 | **0** |
+| Snowballing seed R001 (87 references + 0 citations) | 87 | — | 6 | **3** (R177, R178, R179) |
+| Snowballing (both seeds) | 131 | 126 (5 duplicates removed) | 7 | **3** |
+| **Total kept** | | | | **6 papers** |
 
-- Sau snowballing còn **126** bản ghi mới (131 trừ 5 bản trùng), giữ lại **3** bài; cộng 3 bài của phễu chính thành **6 bài INCLUDE**.
-- Bài bị loại ở vòng 2 của snowballing: R081 (IC-I); R143, R147, R204 (EC-A tạm thời, chưa lấy được toàn văn).
-- Chi tiết số liệu xem `prisma-flow.md`.
+- After snowballing, **126** new records remained (131 minus 5 duplicates) and **3** papers were kept; together with the 3 papers from the main funnel this gives **6 INCLUDE papers**.
+- Papers excluded in snowballing round 2: R081 (IC-I); R143, R147, R204 (EC-A, provisional, full text not yet obtained).
+- See `prisma-flow.md` for the detailed numbers.
 
-### Danh sách PDF đã tải
+### Downloaded PDFs
 
-PDF nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu cầu của cô, 2026-12-11). Bảng dưới chỉ liệt kê 13 bài được giữ sau vòng 1 (đã đọc toàn văn ở vòng 2). Link DOI để đối chiếu bản gốc.
+The PDFs are in the repo folder `PAPERS/` (uploaded to GitHub at the teacher's request, 2026-12-11). The table below lists only the 13 papers kept after round 1 (read in full text in round 2). DOI links are given for checking against the originals.
 
-| Bài | Vòng 1 | Vòng 2 | Link |
+| Paper | Round 1 | Round 2 | Link |
 |---|---|---|---|
 | R001 | INCLUDE | INCLUDE | [10.1145/3861082](https://doi.org/10.1145/3861082) |
 | R004 | INCLUDE | EXCLUDE IC-I | [10.1145/3652157](https://doi.org/10.1145/3652157) |
@@ -49,102 +49,102 @@ PDF nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu c�
 
 ---
 
-## 2. Bảng bằng chứng
+## 2. Evidence table
 
-| Paper | Tool/LLM | Dataset | Metric | Đối chứng | Kết quả | Code | Hạn chế | Gần RQ | Tin cậy |
+| Paper | Tool/LLM | Dataset | Metric | Comparator | Results | Code | Limitations | Near RQ | Reliability |
 |---|---|---|---|---|---|---|---|:---:|:---:|
-| **R001**<br>Black-Box Mutation Testing of Web APIs<br>TOSEM 2026<br>[DOI](https://doi.org/10.1145/3861082) | HttpMutator, Pitest, EvoMaster, Schemathesis; không LLM | 30 operation / 19 REST API | Black-box mutation score | Pitest (MS mã nguồn); EvoMaster vs Schemathesis | ρ = 0.68 với MS mã nguồn; MS 0.73 / 0.50 / 0.13 | [GitHub](https://github.com/isa-group/JSONmutator) | 30 operation; chỉ 2 công cụ ở RQ3 | P I O | Cao |
-| **R007**<br>Req2Test<br>SAC 2026<br>[DOI](https://doi.org/10.1145/3748522.3780013) | Req2Test + GPT-4 | 4 dự án REST API, 34 người; 24 QuixBugs | Mutation score (PIT), coverage | EvoSuite; test viết tay QuixBugs | MS 81.91%; UseCase 71.8 vs 22.9 (EvoSuite) | [GitHub](https://github.com/specgentest/req2test-tool) | 4 dự án nhỏ; LLM ngẫu nhiên | P I O | Cao |
-| **R018**<br>APIDiffer (Ethereum API)<br>PACMPL 2026<br>[DOI](https://doi.org/10.1145/3798219) | APIDiffer + GPT-5 | 11 client Ethereum | Coverage, số bug, tỉ lệ dương tính giả | EtherDiffer, rpctestgen, EvoMaster v4.0.0 | 72 bug; coverage cao hơn tới 89.67% | [Zenodo](https://doi.org/10.5281/zenodo.18809463) | Phụ thuộc đặc tả; LLM có thể lọc sai | P I | Cao |
-| **R177**<br>RESTest constraint-based<br>ICSOC 2020<br>[DOI](https://doi.org/10.1007/978-3-030-65310-1_33) | RESTest + IDLReasoner; không LLM | 9 operation / 6 API thương mại | % test hợp lệ, số failure | Random testing (RT) | Hợp lệ: RT TB 40.1%, CBT tới 100%; failure 4,278 vs 2,920 | [GitHub](https://github.com/isa-group/icsoc-2020-supplementary-material) | Không lặp, không kiểm định thống kê | P I | Cao |
-| **R178**<br>RESTest (demo)<br>ISSTA 2021<br>[DOI](https://doi.org/10.1145/3460319.3469082) | RESTest; không LLM | 3 dịch vụ (offline); 15 dịch vụ / 7 API (online) | Số failure | Random testing (RT) | RT/CBT: 0/535, 67/161, 0/513 | [GitHub](https://github.com/isa-group/RESTest) | N/A | P I | Cao |
-| **R179**<br>Online Testing of RESTful APIs<br>ESEC/FSE 2022<br>[DOI](https://doi.org/10.1145/3540250.3549144) | RESTest (228 bot); không LLM | 13 API công nghiệp, 189 operation, 15 ngày | Failure, FDR, số fault, coverage | So nội bộ: RT, CBT, ART | ~390K failure; 147 fault (65 xác nhận) | [Zenodo](https://doi.org/10.5281/zenodo.6941292) | 13 API; gom cụm fault có thể sai | P I | Cao |
+| **R001**<br>Black-Box Mutation Testing of Web APIs<br>TOSEM 2026<br>[DOI](https://doi.org/10.1145/3861082) | HttpMutator, Pitest, EvoMaster, Schemathesis; no LLM | 30 operations / 19 REST APIs | Black-box mutation score | Pitest (source-code MS); EvoMaster vs Schemathesis | ρ = 0.68 with source-code MS; MS 0.73 / 0.50 / 0.13 | [GitHub](https://github.com/isa-group/JSONmutator) | 30 operations; only 2 tools in RQ3 | P I O | High |
+| **R007**<br>Req2Test<br>SAC 2026<br>[DOI](https://doi.org/10.1145/3748522.3780013) | Req2Test + GPT-4 | 4 REST API projects, 34 participants; 24 QuixBugs | Mutation score (PIT), coverage | EvoSuite; hand-written QuixBugs tests | MS 81.91%; UseCase 71.8 vs 22.9 (EvoSuite) | [GitHub](https://github.com/specgentest/req2test-tool) | 4 small projects; LLM randomness | P I O | High |
+| **R018**<br>APIDiffer (Ethereum API)<br>PACMPL 2026<br>[DOI](https://doi.org/10.1145/3798219) | APIDiffer + GPT-5 | 11 Ethereum clients | Coverage, number of bugs, false-positive rate | EtherDiffer, rpctestgen, EvoMaster v4.0.0 | 72 bugs; coverage up to 89.67% higher | [Zenodo](https://doi.org/10.5281/zenodo.18809463) | Depends on the specification; LLM may filter wrongly | P I | High |
+| **R177**<br>RESTest constraint-based<br>ICSOC 2020<br>[DOI](https://doi.org/10.1007/978-3-030-65310-1_33) | RESTest + IDLReasoner; no LLM | 9 operations / 6 commercial APIs | % valid tests, number of failures | Random testing (RT) | Valid: RT avg 40.1%, CBT up to 100%; failures 4,278 vs 2,920 | [GitHub](https://github.com/isa-group/icsoc-2020-supplementary-material) | No repetitions, no statistical tests | P I | High |
+| **R178**<br>RESTest (demo)<br>ISSTA 2021<br>[DOI](https://doi.org/10.1145/3460319.3469082) | RESTest; no LLM | 3 services (offline); 15 services / 7 APIs (online) | Number of failures | Random testing (RT) | RT/CBT: 0/535, 67/161, 0/513 | [GitHub](https://github.com/isa-group/RESTest) | N/A | P I | High |
+| **R179**<br>Online Testing of RESTful APIs<br>ESEC/FSE 2022<br>[DOI](https://doi.org/10.1145/3540250.3549144) | RESTest (228 bots); no LLM | 13 industrial APIs, 189 operations, 15 days | Failures, FDR, number of faults, coverage | Internal comparison: RT, CBT, ART | ~390K failures; 147 faults (65 confirmed) | [Zenodo](https://doi.org/10.5281/zenodo.6941292) | 13 APIs; fault clustering may be wrong | P I | High |
 
 ---
 
-## 3. Chi tiết từng bài
+## 3. Per-paper details
 
 ### R001 — Xu et al. (2026), *Black-Box Mutation Testing of Web APIs*
 - **Venue / DOI:** ACM TOSEM, [10.1145/3861082](https://doi.org/10.1145/3861082)
-- **Tool/LLM:** HttpMutator (23 toán tử đột biến trên HTTP response); Pitest; EvoMaster (REG, SC), Schemathesis; AGORA+, RESTest, PICT. Không dùng LLM. Bài không ghi phiên bản.
-- **Dataset:** 30 API operation từ 19 API (20 operation từ benchmark WFD và REST-GO, còn lại là API thương mại). Budget 10k request (API mở), 1k (API thương mại).
-- **Metric:** black-box mutation score; tương quan Spearman/Pearson với MS mức mã nguồn; coverage hộp đen.
-- **Đối chứng:** MS mã nguồn của Pitest (RQ2); sinh mutant vét cạn so với ngẫu nhiên; EvoMasterREG, EvoMasterSC, Schemathesis (RQ3).
-- **Kết quả:**
-  - RQ2: Spearman ρ = 0.68 (p < 0.001) giữa MS hộp đen và MS mã nguồn; ρ = 0.99 giữa vét cạn và ngẫu nhiên.
-  - RQ3: MS trung bình EvoMasterREG 0.73, Schemathesis 0.50, EvoMasterSC 0.13; coverage trung bình 0.63 đến 0.77.
-- **Code:** [github.com/isa-group/JSONmutator](https://github.com/isa-group/JSONmutator); gói tái lập [10.5281/zenodo.18320298](https://doi.org/10.5281/zenodo.18320298)
-- **Hạn chế (Threats):** 30 operation có thể chưa đại diện; RQ3 chỉ có Schemathesis và EvoMaster; budget khác nhau giữa API mở và thương mại; chất lượng invariant phụ thuộc AGORA+.
+- **Tool/LLM:** HttpMutator (23 mutation operators on HTTP responses); Pitest; EvoMaster (REG, SC), Schemathesis; AGORA+, RESTest, PICT. No LLM. The paper does not state versions.
+- **Dataset:** 30 API operations from 19 APIs (20 operations from the WFD and REST-GO benchmarks, the rest from commercial APIs). Budget of 10k requests (open APIs) and 1k (commercial APIs).
+- **Metric:** black-box mutation score; Spearman/Pearson correlation with source-code-level MS; black-box coverage.
+- **Comparator:** Pitest source-code MS (RQ2); exhaustive vs random mutant generation; EvoMasterREG, EvoMasterSC, Schemathesis (RQ3).
+- **Results:**
+  - RQ2: Spearman ρ = 0.68 (p < 0.001) between black-box MS and source-code MS; ρ = 0.99 between exhaustive and random.
+  - RQ3: average MS EvoMasterREG 0.73, Schemathesis 0.50, EvoMasterSC 0.13; average coverage 0.63 to 0.77.
+- **Code:** [github.com/isa-group/JSONmutator](https://github.com/isa-group/JSONmutator); replication package [10.5281/zenodo.18320298](https://doi.org/10.5281/zenodo.18320298)
+- **Limitations (Threats):** 30 operations may not be representative; RQ3 covers only Schemathesis and EvoMaster; budgets differ between open and commercial APIs; invariant quality depends on AGORA+.
 
 ### R007 — França & Benitti (2026), *Req2Test: Automatic Generation of Unit Tests from User Stories Using LLMs*
 - **Venue / DOI:** SAC 2026, [10.1145/3748522.3780013](https://doi.org/10.1145/3748522.3780013)
-- **Tool/LLM:** Req2Test Tool + OpenAI GPT-4 (Gpt4Adapter). Baseline EvoSuite (tham số mặc định). JaCoCo, PIT. Bài không ghi phiên bản.
-- **Dataset:** 4 dự án RESTful API (P1–P4, 95–155 LOC, 6–12 class, mỗi dự án 4 user story); 34 người tham gia; 24/40 thuật toán QuixBugs. Dataset: github.com/specgentest/dataset-api.
+- **Tool/LLM:** Req2Test Tool + OpenAI GPT-4 (Gpt4Adapter). Baseline EvoSuite (default parameters). JaCoCo, PIT. The paper does not state versions.
+- **Dataset:** 4 RESTful API projects (P1–P4, 95–155 LOC, 6–12 classes, 4 user stories each); 34 participants; 24/40 QuixBugs algorithms. Dataset: github.com/specgentest/dataset-api.
 - **Metric:** M7 mutation score (PIT); M8 code coverage; M16/M17 pass rate; Likert M1–M15.
-- **Đối chứng:** EvoSuite (Phase II); bộ test viết tay của QuixBugs (Phase III).
-- **Kết quả:**
-  - Phase I: coverage TB 85.97%, MS TB 81.91% *(abstract ghi coverage 91.75%; chép theo mục 4.1)*.
-  - Phase II (Table 5): MS gói Model 91.2 vs 95.7 (tương đương theo TOST); gói UseCase 71.8 vs 22.9 (g = 3.48); Controller: EvoSuite không sinh được test.
-  - Phase III: pass rate 96.0% vs 99.4% (Table 6); bản lỗi phát hiện 54.5% vs 74.9%, tức khoảng 72.8% (Table 7).
+- **Comparator:** EvoSuite (Phase II); QuixBugs hand-written test suite (Phase III).
+- **Results:**
+  - Phase I: average coverage 85.97%, average MS 81.91% *(the abstract states coverage 91.75%; values taken from Section 4.1)*.
+  - Phase II (Table 5): MS for the Model package 91.2 vs 95.7 (equivalent by TOST); UseCase package 71.8 vs 22.9 (g = 3.48); Controller: EvoSuite could not generate tests.
+  - Phase III: pass rate 96.0% vs 99.4% (Table 6); faulty versions detected 54.5% vs 74.9%, i.e. about 72.8% (Table 7).
 - **Code:** [github.com/specgentest/req2test-tool](https://github.com/specgentest/req2test-tool)
-- **Hạn chế (Threats):** LLM ngẫu nhiên; EvoSuite chạy mặc định và phải chỉnh nhỏ cho Spring Boot; chỉ 4 dự án nhỏ cùng kiểu; chỉ 24/40 thuật toán QuixBugs hợp với DSL.
+- **Limitations (Threats):** LLM randomness; EvoSuite run with defaults and needed small adjustments for Spring Boot; only 4 small projects of the same kind; only 24/40 QuixBugs algorithms fit the DSL.
 
 ### R018 — Ma et al. (2026), *When Specifications Meet Reality: Uncovering API Inconsistencies in Ethereum Infrastructure*
 - **Venue / DOI:** PACMPL (OOPSLA1), [10.1145/3798219](https://doi.org/10.1145/3798219)
-- **Tool/LLM:** APIDiffer (Python 3) + OpenAI GPT-5 (temperature 0). Baseline: EtherDiffer (commit c8c13a3), rpctestgen (commit 77b37aa), EvoMaster v4.0.0.
-- **Dataset:** 11 client Ethereum chính (execution và consensus layer), testnet cục bộ (kurtosis); đặc tả JSON-RPC API và Beacon-API.
-- **Metric:** code coverage (function/statement); bộ nhớ; số bug thật; tỉ lệ dương tính giả.
-- **Đối chứng:** EtherDiffer, rpctestgen, EvoMaster (Table 4); ablation.
-- **Kết quả:** 72 bug, 90.28% đã được xác nhận hoặc sửa; coverage gói API 43.20% và 40.40%, cao hơn baseline tới 77.77% và 89.67% (Table 4); coverage toàn client 32.40%; giảm dương tính giả 37.38%.
-- **Code:** artifact trên Zenodo [10.5281/zenodo.18809463](https://doi.org/10.5281/zenodo.18809463) (không thấy GitHub của tác giả).
-- **Hạn chế (Threats):** phụ thuộc chất lượng đặc tả; khó sinh tham số mật mã hợp lệ; LLM có thể phân loại sai nên số bug có thể bị đếm thiếu; không dùng phản hồi coverage lúc chạy.
+- **Tool/LLM:** APIDiffer (Python 3) + OpenAI GPT-5 (temperature 0). Baselines: EtherDiffer (commit c8c13a3), rpctestgen (commit 77b37aa), EvoMaster v4.0.0.
+- **Dataset:** 11 major Ethereum clients (execution and consensus layers), local testnet (kurtosis); JSON-RPC API and Beacon-API specifications.
+- **Metric:** code coverage (function/statement); memory; number of real bugs; false-positive rate.
+- **Comparator:** EtherDiffer, rpctestgen, EvoMaster (Table 4); ablation.
+- **Results:** 72 bugs, 90.28% confirmed or fixed; API-package coverage 43.20% and 40.40%, up to 77.77% and 89.67% higher than the baselines (Table 4); whole-client coverage 32.40%; false positives reduced by 37.38%.
+- **Code:** artifact on Zenodo [10.5281/zenodo.18809463](https://doi.org/10.5281/zenodo.18809463) (no author GitHub found).
+- **Limitations (Threats):** depends on specification quality; hard to generate valid cryptographic parameters; the LLM may misclassify, so bugs may be undercounted; no runtime coverage feedback.
 
 ### R177 — Martin-Lopez et al. (2020), *RESTest: Black-Box Constraint-Based Testing of RESTful Web APIs*
 - **Venue / DOI:** ICSOC 2020, [10.1007/978-3-030-65310-1_33](https://doi.org/10.1007/978-3-030-65310-1_33)
-- **Tool/LLM:** RESTest + IDLReasoner; Java JDK 8. Không dùng LLM.
-- **Dataset:** 9 operation của 6 API thương mại (GitHub, Foursquare, Stripe, Tumblr, Yelp, YouTube), 5–31 tham số; mỗi SUT 1.000 test nominal + 1.000 test faulty.
-- **Metric:** % test hợp lệ; thời gian sinh; số failure theo 5 oracle (5XX, OAS, 2XXP, 2XXD, 4XX).
-- **Đối chứng:** random testing (RT) so với constraint-based testing (CBT).
-- **Kết quả:**
-  - Table 2: RT sinh 1.3% (Stripe) đến 89% (Foursquare) test hợp lệ, TB 40.1%; CBT đạt 100% ở GitHub, Tumblr, YouTube-GV (và ở Foursquare, Stripe, YouTube-S sau khi bổ sung ràng buộc).
-  - Table 3: CBT 4,278 failure ở cả 9 dịch vụ; RT 2,920 failure ở 5/9.
+- **Tool/LLM:** RESTest + IDLReasoner; Java JDK 8. No LLM.
+- **Dataset:** 9 operations of 6 commercial APIs (GitHub, Foursquare, Stripe, Tumblr, Yelp, YouTube), 5–31 parameters; 1,000 nominal tests + 1,000 faulty tests per SUT.
+- **Metric:** % valid tests; generation time; number of failures by 5 oracles (5XX, OAS, 2XXP, 2XXD, 4XX).
+- **Comparator:** random testing (RT) vs constraint-based testing (CBT).
+- **Results:**
+  - Table 2: RT generated 1.3% (Stripe) to 89% (Foursquare) valid tests, average 40.1%; CBT reached 100% for GitHub, Tumblr, YouTube-GV (and for Foursquare, Stripe, YouTube-S after adding constraints).
+  - Table 3: CBT 4,278 failures in all 9 services; RT 2,920 failures in 5/9.
 - **Code:** [github.com/isa-group/icsoc-2020-supplementary-material](https://github.com/isa-group/icsoc-2020-supplementary-material)
-- **Hạn chế (Threats):** không lặp và không kiểm định thống kê vì quota API; 9 dịch vụ có thể chưa đại diện; tự viết OAS cho 3 dịch vụ.
+- **Limitations (Threats):** no repetitions and no statistical tests because of API quotas; 9 services may not be representative; OAS written by the authors for 3 services.
 
 ### R178 — Martin-Lopez et al. (2021), *RESTest: Automated Black-Box Testing of RESTful Web APIs* (demo)
 - **Venue / DOI:** ISSTA 2021, [10.1145/3460319.3469082](https://doi.org/10.1145/3460319.3469082)
-- **Tool/LLM:** RESTest (generator fuzzing, random, constraint-based). Không dùng LLM. Không ghi phiên bản.
-- **Dataset:** offline 3 dịch vụ (Stripe, Yelp, YouTube), 2.000 test mỗi dịch vụ; online 15 dịch vụ của 7 API trong 5 ngày.
-- **Metric:** số failure.
-- **Đối chứng:** RT so với CBT (offline).
-- **Kết quả:** Table 1 (RT / CBT): Stripe 0 / 535, Yelp 67 / 161, YouTube 0 / 513 failure. Online: hơn 90K test, 30% phát hiện failure.
+- **Tool/LLM:** RESTest (fuzzing, random and constraint-based generators). No LLM. No version stated.
+- **Dataset:** offline 3 services (Stripe, Yelp, YouTube), 2,000 tests per service; online 15 services of 7 APIs over 5 days.
+- **Metric:** number of failures.
+- **Comparator:** RT vs CBT (offline).
+- **Results:** Table 1 (RT / CBT): Stripe 0 / 535, Yelp 67 / 161, YouTube 0 / 513 failures. Online: more than 90K tests, 30% revealed failures.
 - **Code:** [github.com/isa-group/RESTest](https://github.com/isa-group/RESTest)
-- **Hạn chế:** N/A (bài demo 4 trang, không có mục Threats to Validity).
+- **Limitations:** N/A (4-page demo paper, no Threats to Validity section).
 
 ### R179 — Martin-Lopez et al. (2022), *Online Testing of RESTful APIs: Promises and Challenges*
 - **Venue / DOI:** ESEC/FSE 2022, [10.1145/3540250.3549144](https://doi.org/10.1145/3540250.3549144)
-- **Tool/LLM:** RESTest trong kiến trúc nhiều bot (75 test bot, 228 bot tổng). Không dùng LLM.
-- **Dataset:** 13 API công nghiệp (189 operation), chạy 15 ngày (378 giờ), hơn 1 triệu test case.
-- **Metric:** số failure, failure detection ratio (FDR), số fault, API coverage.
-- **Đối chứng:** so giữa các chiến lược trong cùng công cụ: RT, CBT, ART và các kiểu sinh dữ liệu.
-- **Kết quả:** khoảng 390K failure; FDR 0.04–0.79; 147 fault ở 11 API (65 đã xác nhận/sửa); fault riêng: RT 63, CBT 31, ART 4; 52 fault do input không hợp lệ được xử lý như hợp lệ. *(Abstract ghi 254 bug, mục Threats ghi 139; chép theo phần tóm tắt RQ2.)*
-- **Code:** Zenodo [10.5281/zenodo.6941292](https://doi.org/10.5281/zenodo.6941292); RESTest trên GitHub.
-- **Hạn chế (Threats):** công cụ có thể có bug; cách RESTest cài đặt kỹ thuật ảnh hưởng kết quả; gom cụm fault có thể sai; 13 API có thể chưa đại diện.
+- **Tool/LLM:** RESTest in a multi-bot architecture (75 test bots, 228 bots in total). No LLM.
+- **Dataset:** 13 industrial APIs (189 operations), run for 15 days (378 hours), more than 1 million test cases.
+- **Metric:** number of failures, failure detection ratio (FDR), number of faults, API coverage.
+- **Comparator:** comparison between strategies within the same tool: RT, CBT, ART and data-generation types.
+- **Results:** about 390K failures; FDR 0.04–0.79; 147 faults in 11 APIs (65 confirmed/fixed); unique faults: RT 63, CBT 31, ART 4; 52 faults caused by invalid inputs handled as valid. *(The abstract states 254 bugs and the Threats section states 139; values taken from the RQ2 summary.)*
+- **Code:** Zenodo [10.5281/zenodo.6941292](https://doi.org/10.5281/zenodo.6941292); RESTest on GitHub.
+- **Limitations (Threats):** the tool may contain bugs; the way RESTest implements the techniques affects the results; fault clustering may be wrong; 13 APIs may not be representative.
 
 ---
 
-## 4. Cách chấm "Tin cậy"
+## 4. "Reliability" scoring
 
-4 câu hỏi của cô: **Q1** thiết kế rõ, **Q2** có dataset và cỡ mẫu, **Q3** có baseline, **Q4** metric được định nghĩa.
-Thang điểm: 3–4 = Cao, 2 = Vừa, 0–1 = Thấp. Không dùng để loại bài.
+The teacher's 4 questions: **Q1** clear design, **Q2** dataset and sample size reported, **Q3** baseline present, **Q4** metric defined.
+Scale: 3–4 = High, 2 = Medium, 0–1 = Low. Not used to exclude papers.
 
-| Paper | Q1 | Q2 | Q3 | Q4 | Điểm |
+| Paper | Q1 | Q2 | Q3 | Q4 | Score |
 |---|:---:|:---:|:---:|:---:|:---:|
-| R001 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
-| R007 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
-| R018 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
-| R177 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
-| R178 | ✗ | ✓ | ✓ | ✓ | 3 (Cao) |
-| R179 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
+| R001 | ✓ | ✓ | ✓ | ✓ | 4 (High) |
+| R007 | ✓ | ✓ | ✓ | ✓ | 4 (High) |
+| R018 | ✓ | ✓ | ✓ | ✓ | 4 (High) |
+| R177 | ✓ | ✓ | ✓ | ✓ | 4 (High) |
+| R178 | ✗ | ✓ | ✓ | ✓ | 3 (High) |
+| R179 | ✓ | ✓ | ✓ | ✓ | 4 (High) |
 
-R178 Q1 = ✗ vì bài demo chỉ mô tả 2 thí nghiệm, không nêu RQ.
+R178 Q1 = ✗ because the demo paper only describes 2 experiments and states no RQ.
