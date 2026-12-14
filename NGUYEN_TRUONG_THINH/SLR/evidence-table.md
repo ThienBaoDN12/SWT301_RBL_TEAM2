@@ -173,11 +173,3 @@ R178 Q1 = ✗ vì bài demo chỉ mô tả 2 thí nghiệm, không nêu RQ.
 ## 6. Ứng viên phản chứng (Gần RQ ≥ 3 yếu tố)
 
 **R001** và **R007** (P I O). Cả hai đo mutation score, nhưng không phải requirements-based mutation score trên RESTestBench, và không có đối chứng EP chỉ lớp hợp lệ.
-
----
-
-## 7. Checklist Bước 10
-
-- [x] Mọi dòng có DOI/URL.
-- [x] Ít nhất 50% dòng có số thật ở cột Kết quả (6/6).
-- [x] Gần RQ, Tin cậy, Đối chứng điền đủ cả 6 dòng.
