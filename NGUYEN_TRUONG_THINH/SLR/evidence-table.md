@@ -49,26 +49,7 @@ PDF nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu c�
 
 ---
 
-## 2. Kiểm tra PICO đủ 4 yếu tố (đã có ai làm RQ này chưa?)
-
-Mỗi bài được đối chiếu trong toàn văn PDF. ✓ = có, ✗ = không có, ~ = có một phần.
-
-| Paper | P | I | C | O | Ghi chú khi đọc toàn văn |
-|---|:---:|:---:|:---:|:---:|---|
-| **R001** | ✓ | ~ | ✗ | ~ | Đo black-box mutation score cho test REST API, chọn 3 giá trị đại diện mỗi tham số; không dùng EP, không có lớp không hợp lệ riêng, không so với EP chỉ hợp lệ. |
-| **R007** | ✓ | ✓ | ✗ | ~ | Dùng EP + phân tích giá trị biên (lớp hợp lệ và không hợp lệ) cho REST API, đo mutation score mức mã nguồn (PIT); đối chứng là EvoSuite, không phải EP chỉ hợp lệ. |
-| **R018** | ✓ | ~ | ✗ | ✗ | Sinh request hợp lệ và không hợp lệ từ đặc tả; đo coverage và số bug, không đo mutation score. |
-| **R177** | ✓ | ~ | ✗ | ✗ | Test nominal và test faulty (vi phạm ràng buộc); so random với constraint-based; đo số failure. |
-| **R178** | ✓ | ~ | ✗ | ✗ | Bản demo của RESTest; đo số failure. |
-| **R179** | ✓ | ~ | ✗ | ✗ | Test online 13 API; có bot làm hỏng dữ liệu đầu vào; đo failure và fault. |
-
-**Kiểm tra bằng từ khóa trong toàn văn cả 6 PDF:** "RESTestBench" 0 lần; "requirement(s)-based mutation" 0 lần; "valid-only" / "only valid" 0 lần.
-
-**Kết luận:** **Không bài nào có đủ 4 yếu tố P, I, C, O.** Không bài nào có C (so với EP chỉ lớp hợp lệ), và không bài nào đo requirements-based mutation score trên RESTestBench. Như vậy RQ của nhóm chưa có người làm. Bài gần nhất là **R007** (P, I và một phần O), nên dùng làm bài nền và so sánh khi đề xuất hướng nghiên cứu.
-
----
-
-## 3. Bảng bằng chứng
+## 2. Bảng bằng chứng
 
 | Paper | Tool/LLM | Dataset | Metric | Đối chứng | Kết quả | Code | Hạn chế | Gần RQ | Tin cậy |
 |---|---|---|---|---|---|---|---|:---:|:---:|
@@ -81,7 +62,7 @@ Mỗi bài được đối chiếu trong toàn văn PDF. ✓ = có, ✗ = không
 
 ---
 
-## 4. Chi tiết từng bài
+## 3. Chi tiết từng bài
 
 ### R001 — Xu et al. (2026), *Black-Box Mutation Testing of Web APIs*
 - **Venue / DOI:** ACM TOSEM, [10.1145/3861082](https://doi.org/10.1145/3861082)
@@ -152,7 +133,7 @@ Mỗi bài được đối chiếu trong toàn văn PDF. ✓ = có, ✗ = không
 
 ---
 
-## 5. Cách chấm "Tin cậy"
+## 4. Cách chấm "Tin cậy"
 
 4 câu hỏi của cô: **Q1** thiết kế rõ, **Q2** có dataset và cỡ mẫu, **Q3** có baseline, **Q4** metric được định nghĩa.
 Thang điểm: 3–4 = Cao, 2 = Vừa, 0–1 = Thấp. Không dùng để loại bài.
@@ -167,9 +148,3 @@ Thang điểm: 3–4 = Cao, 2 = Vừa, 0–1 = Thấp. Không dùng để loại
 | R179 | ✓ | ✓ | ✓ | ✓ | 4 (Cao) |
 
 R178 Q1 = ✗ vì bài demo chỉ mô tả 2 thí nghiệm, không nêu RQ.
-
----
-
-## 6. Ứng viên phản chứng (Gần RQ ≥ 3 yếu tố)
-
-**R001** và **R007** (P I O). Cả hai đo mutation score, nhưng không phải requirements-based mutation score trên RESTestBench, và không có đối chứng EP chỉ lớp hợp lệ.
