@@ -61,7 +61,7 @@
 - `03_final_included.csv`: chỉ gồm 1 bản ghi `v2_decision = INCLUDE` (`R020`; tổng 22 cột).
 - `SNOWBALL/01_all_records.csv`, `SNOWBALL/02_after_screening_v1.csv`, `SNOWBALL/03_final_included.csv`: bộ file riêng cho nhánh snowballing (thêm cột `seed_id` ngay sau `seed`: 18 cột cho `01`, 23 cột cho `02` và `03`).
 - `prisma-flow.md`: sơ đồ PRISMA tách phễu chính và nhánh snowballing kèm bảng đối chiếu `XX`–`KK`.
-- *(Các file PDF tải về để đọc toàn văn lưu cục bộ trong `papers/`, không push lên GitHub theo README 8.7.)*
+- *(Các bản PDF mở tải về để đọc toàn văn lưu trong `papers/` và được đưa lên GitHub theo yêu cầu giảng viên; xem danh mục đối chiếu DOI tại `evidence-table.md` mục 1.)*
 
 ---
 
@@ -143,3 +143,27 @@
 | Bao_R231 (`10.1145/3460319.3469082`) | backward | 25 | 25 | 2 | 2 | 1 |
 | Bao_R231 (`10.1145/3460319.3469082`) | forward | 119 | 119 | 6 | 6 | 2 |
 | **Tổng** | | **191** | **191** | **10** | **10** | **3** |
+
+---
+
+## 7. Rà soát bổ sung cho RBL-2 (Kiểm chứng RQ & GAP) → `rq-check.md`
+
+### 7.1. Rà nghiên cứu mạnh nhất 12 tháng gần đây (2025–2026) — Việc 4 Bước 2
+- **Ngày thực hiện:** `2026-12-14` (kết hợp dữ liệu trích dẫn đi tới từ Semantic Scholar đã truy vấn ngày `2026-12-11`).
+- **Phạm vi & chuỗi truy vấn nguyên văn:**
+  1. **Lớp L2 (Semantic Scholar forward citations của `Bao_R231` `10.1145/3460319.3469082`, 2026-12-11):** tổng `119` bài trích dẫn, trong đó lọc riêng cửa sổ 12 tháng gần đây thu được **`30` bài xuất bản năm 2026** và **`22` bài năm 2025** (toàn bộ metadata lưu trong `SNOWBALL/01_all_records.csv`, mã `R099–R160`).
+  2. **Xác minh web học thuật bổ sung (2026-12-14):**
+     - Query 1: `"RESTestBench" REST API benchmark arXiv 2026` → xác nhận thông tin bản `arXiv:2604.25862` (accepted EASE 2026) và kho mã nguồn `https://github.com/casablancahotelsoftware/RESTestBench`.
+     - Query 2: `"Black-Box Mutation Testing of Web APIs" TOSEM 2026 Xu Martin-Lopez` → xác nhận thông tin bài báo `R100` (ACM TOSEM 2026, `10.1145/3861082`) và công cụ `HttpMutator`.
+- **Các bài mạnh nhất 2025–2026 được chọn đưa vào bảng đối chiếu `rq-check.md` (4 bài):**
+  - `R126` (Ma et al., PACMPL / OOPSLA 2026, `10.1145/3798219`) — *APIDiffer* (`INCLUDE` cá nhân; top venue OOPSLA 2026, sinh test hợp lệ + không hợp lệ từ đặc tả API).
+  - `R119` (Kogler et al., `arXiv:2604.25862`, accepted EASE 2026) — *RESTestBench* (bị loại `IC-T` preprint ở SLR nhưng là benchmark gốc và metric `requirement-based mutation score` trực tiếp trong RQ).
+  - `R100` (Xu et al., ACM TOSEM 2026, `10.1145/3861082`) — *Black-Box Mutation Testing of Web APIs (HttpMutator)* (top venue TOSEM 2026, gần nhất về chủ đề mutation testing black-box cho Web API).
+  - `R141` (Xu et al., Proc. ACM Softw. Eng. / FSE 2025, `10.1145/3728964`) — *EmRest* (top venue FSE 2025, có ablation trực tiếp giữa test hợp lệ và *Exceptional Testing* không hợp lệ).
+- **Lý do không chọn các bài 2026 khác vào bảng đối thủ gần nhất:** `R101` (*RESTberus*, benchmark trace microservice, không sinh input EP), `R112` (*APIPilot*, preprint LLM suy diễn dependency), `R114` (*RESTOR*, sinh test oracle/assertion bằng RL), `R115` (*BackendForge*, benchmark sinh mã backend), `R117` (*BACScout*, kiểm thử bảo mật phân quyền BAC), `R118` (*R005*, báo cáo kinh nghiệm triển khai công nghiệp).
+
+### 7.2. Kiểm tra kết quả âm tính ("vì sao gap còn trống") — Bước 2
+- **Ngày thực hiện:** `2026-12-14`
+- **Query nguyên văn:** `"equivalence partitioning" "REST API" ("negative result" OR "did not improve" OR "no improvement" OR "mutation score")`
+- **Nguồn:** Tìm kiếm web học thuật tổng hợp.
+- **Kết quả:** Không phát hiện nghiên cứu nào công bố kết quả âm tính khẳng định việc thêm lớp tương đương không hợp lệ vào EP không cải thiện *requirement-based mutation score* trên REST API. Các bằng chứng gần nhất chỉ cho thấy mở rộng độ sâu tổ hợp $t$-wise vượt quá 1-wise trên cùng tập phân hoạch thường không cải thiện thêm mutation score do trùng lặp lớp tương đương. Kết quả đã ghi vào `rq-check.md` mục 2.
