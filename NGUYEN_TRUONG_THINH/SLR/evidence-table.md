@@ -29,31 +29,23 @@
 
 ### Danh sách PDF đã tải
 
-Đã tải 21 PDF, tất cả nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu cầu của cô, 2026-12-11). Link DOI để đối chiếu bản gốc.
+PDF nằm trong thư mục `PAPERS/` của repo (đưa lên GitHub theo yêu cầu của cô, 2026-12-11). Bảng dưới chỉ liệt kê 13 bài được giữ sau vòng 1 (đã đọc toàn văn ở vòng 2). Link DOI để đối chiếu bản gốc.
 
 | Bài | Vòng 1 | Vòng 2 | Link |
 |---|---|---|---|
 | R001 | INCLUDE | INCLUDE | [10.1145/3861082](https://doi.org/10.1145/3861082) |
-| R002 | EXCLUDE EC-O | — | [10.1145/3183519.3183537](https://doi.org/10.1145/3183519.3183537) |
-| R003 | EXCLUDE IC-Y | — | [10.1145/2594368.2594377](https://doi.org/10.1145/2594368.2594377) |
 | R004 | INCLUDE | EXCLUDE IC-I | [10.1145/3652157](https://doi.org/10.1145/3652157) |
 | R005 | INCLUDE | EXCLUDE IC-I | [10.1145/3593801](https://doi.org/10.1145/3593801) |
-| R006 | EXCLUDE IC-P | — | [10.1145/3656340](https://doi.org/10.1145/3656340) |
 | R007 | INCLUDE | INCLUDE | [10.1145/3748522.3780013](https://doi.org/10.1145/3748522.3780013) |
-| R008 | EXCLUDE IC-P | — | [10.1145/3832214](https://doi.org/10.1145/3832214) |
 | R009 | INCLUDE | EXCLUDE IC-I | [10.1145/3597205](https://doi.org/10.1145/3597205) |
-| R011 | EXCLUDE IC-P | — | [10.1145/3832105](https://doi.org/10.1145/3832105) |
-| R015 | EXCLUDE IC-P | — | [10.1145/3609427](https://doi.org/10.1145/3609427) |
 | R018 | INCLUDE | INCLUDE | [10.1145/3798219](https://doi.org/10.1145/3798219) |
 | R019 | INCLUDE | EXCLUDE IC-I | [10.1145/3477271](https://doi.org/10.1145/3477271) |
 | R025 | INCLUDE | EXCLUDE IC-I | [10.1145/3293455](https://doi.org/10.1145/3293455) |
-| R028 | EXCLUDE IC-P | — | [10.1145/3448977](https://doi.org/10.1145/3448977) |
 | R034 | INCLUDE | EXCLUDE IC-I | [10.1145/3491038](https://doi.org/10.1145/3491038) |
 | R081 (snowball) | INCLUDE | EXCLUDE IC-I | [10.1109/icse55347.2025.00179](https://doi.org/10.1109/icse55347.2025.00179) |
 | R177 (snowball) | INCLUDE | INCLUDE | [10.1007/978-3-030-65310-1_33](https://doi.org/10.1007/978-3-030-65310-1_33) |
 | R178 (snowball) | INCLUDE | INCLUDE | [10.1145/3460319.3469082](https://doi.org/10.1145/3460319.3469082) |
 | R179 (snowball) | INCLUDE | INCLUDE | [10.1145/3540250.3549144](https://doi.org/10.1145/3540250.3549144) |
-| R206 (snowball, tham khảo [82] của R001) | EXCLUDE IC-I | — | [CEUR Vol-2072 paper3](https://ceur-ws.org/Vol-2072/paper3.pdf) |
 
 ---
 
