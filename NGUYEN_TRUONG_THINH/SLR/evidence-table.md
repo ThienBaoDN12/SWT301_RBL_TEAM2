@@ -72,7 +72,7 @@ Mỗi bài được đối chiếu trong toàn văn PDF. ✓ = có, ✗ = không
 
 **Kiểm tra bằng từ khóa trong toàn văn cả 6 PDF:** "RESTestBench" 0 lần; "requirement(s)-based mutation" 0 lần; "valid-only" / "only valid" 0 lần.
 
-**Kết luận:** **Không bài nào có đủ 4 yếu tố P, I, C, O.** Không bài nào có C (so với EP chỉ lớp hợp lệ), và không bài nào đo requirements-based mutation score trên RESTestBench. Như vậy RQ của nhóm chưa có người làm. Bài gần nhất là **R007** (P, I và một phần O), nên dùng làm bài nền và so sánh khi đề xuất hướng nghiên cứu (xem mục 7).
+**Kết luận:** **Không bài nào có đủ 4 yếu tố P, I, C, O.** Không bài nào có C (so với EP chỉ lớp hợp lệ), và không bài nào đo requirements-based mutation score trên RESTestBench. Như vậy RQ của nhóm chưa có người làm. Bài gần nhất là **R007** (P, I và một phần O), nên dùng làm bài nền và so sánh khi đề xuất hướng nghiên cứu.
 
 ---
 
@@ -184,20 +184,7 @@ R178 Q1 = ✗ vì bài demo chỉ mô tả 2 thí nghiệm, không nêu RQ.
 
 ---
 
-## 7. Đề xuất gap
-
-| Mã | Yếu tố RQ | 6 bài đã có | Còn thiếu |
-|---|---|---|---|
-| **GAP-C** | C: EP chỉ lớp hợp lệ | Đối chứng là công cụ khác (Pitest, EvoSuite, EvoMaster, Schemathesis, EtherDiffer, rpctestgen) hoặc RT so với CBT | Không bài nào so EP có lớp invalid với EP chỉ lớp valid |
-| **GAP-O** | O: requirements-based MS trên RESTestBench | R001: MS hộp đen; R007: MS mã nguồn; R177–R179: failure/fault; R018: coverage, bug | Không bài nào đo MS theo requirement, không bài nào dùng RESTestBench |
-| **GAP-I** | I: EP valid + invalid, một đại diện mỗi lớp | Có input invalid ở R177, R018, R179; R001 chọn 3 giá trị đại diện mỗi tham số | Không bài nào đo riêng đóng góp của lớp invalid lên mutation score |
-| **GAP-S** | S: 20 requirement ghép cặp, Wilcoxon, 5 seed | R007 có TOST/Wilcoxon nhưng trên unit test; R177 không lặp, không kiểm định | Chưa có thiết kế ghép cặp theo requirement cho REST API |
-
-> **Câu gap gợi ý:** Các nghiên cứu sinh test hộp đen cho REST API đã dùng input không hợp lệ và đo mutation score (R001, R007), nhưng chưa nghiên cứu nào so EP có lớp không hợp lệ với EP chỉ lớp hợp lệ, cũng chưa ai đo requirements-based mutation score trên RESTestBench.
-
----
-
-## 8. Checklist Bước 10
+## 7. Checklist Bước 10
 
 - [x] Mọi dòng có DOI/URL.
 - [x] Ít nhất 50% dòng có số thật ở cột Kết quả (6/6).
