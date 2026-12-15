@@ -32,6 +32,8 @@ Includes only the 6 INCLUDE papers of my evidence table (`03_final_included.csv`
 - R007 (P, I): has EP with valid and invalid classes, but the comparator is EvoSuite and it measures source-code-level mutation score.
 - No paper has C (valid-only EP).
 
+**Gap type:** GAP-C (0/6 papers have a valid-only EP comparator) and GAP-M (0/6 measure requirement-based mutation score under strict scoring).
+
 According to the document's result table (highest 2/4), the RQ is **new**, confirmed within the scope of the literature found, not claimed absolutely. Note: the `near_rq` column in file 03 records R001 and R007 as "P I O" because round 2 was scored broadly (measuring a mutation score counted as O); here the scoring is strict against the specific values in the RQ. If the group reads O broadly, R007 matches 3/4 and the RQ is an **extension** of R007, differing in C.
 
 ---
