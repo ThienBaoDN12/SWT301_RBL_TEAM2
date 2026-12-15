@@ -178,7 +178,7 @@ Công cụ đã tự tra DOI ở cơ quan đăng ký DOI (Crossref/DataCite). B�
 - Truy vấn nguyên văn: `title_and_abstract.search: ("REST API" OR "RESTful" OR "web API" OR OpenAPI) AND (test OR testing) AND ("mutation" OR "equivalence partitioning" OR "invalid input" OR "requirement")`, lọc `from_publication_date: 2025-12-01`, sắp theo `cited_by_count` giảm dần.
 - Số kết quả: 214.
 - Thứ tự chọn: cùng bài toán/metric (REST API + requirement + mutation score) → venue/benchmark lớn → mới nhất.
-- Chọn 3 bài, đưa vào bảng đối chiếu của `gap.md`:
+- Ứng viên tìm được (2026-12-15: **không** đưa vào `gap.md`, gap chỉ dùng 6 bài của evidence table):
   - RESTestBench (Kogler et al., EASE 2026, arXiv 2604.25862): đúng benchmark và metric của RQ; đã đọc toàn văn bản HTML trên arXiv.
   - Req2REST-Guard (EITCE 2026, 10.1109/eitce70137.2026.11634323): đo mutation score trên RESTestBench; chỉ đọc abstract (IEEE trả phí).
   - APITestGenie (AST 2026, 10.1145/3793654.3793743): sinh test từ requirement + OpenAPI; chỉ đọc abstract.
