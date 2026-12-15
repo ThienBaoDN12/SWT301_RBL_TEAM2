@@ -17,8 +17,8 @@
 | :--- | :--- |
 | **P (Population)** | Black-box REST API test case generation from natural-language requirements, OpenAPI specifications, and parameter constraints on a 20-requirement subset of **RESTestBench**. |
 | **I (Intervention)** | Deterministic script-based **Equivalence Partitioning (EP)** incorporating **both valid and invalid equivalence classes**, selecting one representative value per class (no AI/LLM). |
-| **C (Comparator)** | Deterministic script-based **Valid-only Equivalence Partitioning (`valid-only EP`)** executed using the the exact same script, generator rules, and specifications (no AI/LLM). |
-| **O (Outcome)** | **Requirement-based mutation score ($\text{MS}_{\text{req}}$)** computed by RESTestBench. |
+| **C (Comparator)** | Deterministic script-based **Valid-only Equivalence Partitioning (`valid-only EP`)** executed using the exact same script, generator rules, and specifications (no AI/LLM). |
+| **O (Outcome)** | **Requirement-based mutation score ($MS_{req}$)** computed by RESTestBench. |
 | **S (Study Design)** | Controlled paired experiment across 20 requirements, repeated across **5 independent random seeds** and evaluated with a **two-sided Wilcoxon signed-rank test** ($\alpha = 0.05$). |
 
 ---
@@ -84,7 +84,7 @@ From our team-wide Systematic Literature Review (SLR) synthesizing **$N = 22$ un
 We **lock in `GAP-C` (Lack of Controlled Causal Isolation Between `Valid-only EP` and `Valid + Invalid EP`)** as the **single governing research gap** of this proposal:
 
 1. **Direct Alignment with the Independent Variable (`I` vs. `C`):** Our RQ explicitly tests whether adding invalid equivalence classes (`I`) improves effectiveness over valid-only equivalence classes (`C`). Across all $N = 22$ studies in `evidence-table-merged.md`, **`0/22` studies** isolate this exact causal variable (`GAP-C`), whereas `M14` (*EmRest*) only ablates random type-mutation fuzzing and `M02`/`M03`/`M05` compare post-hoc `2xx` mutators without a `valid-only EP` baseline.
-2. **Clean Experimental Control:** By holding the benchmark (`RESTestBench` 20 requirements), the metric (`requirement-based mutation score`), and the deterministic script (`no AI`) strictly constant, `GAP-C` turns the entire experiment into a single-factor controlled study where any observed difference in $\text{MS}_{\text{req}}$ is directly attributable to **invalid equivalence classes**.
+2. **Clean Experimental Control:** By holding the benchmark (`RESTestBench` 20 requirements), the metric (`requirement-based mutation score`), and the deterministic script (`no AI`) strictly constant, `GAP-C` turns the entire experiment into a single-factor controlled study where any observed difference in $MS_{req}$ is directly attributable to **invalid equivalence classes**.
 3. **Practical Impact Statement:** REST API QA engineers and test-generator builders currently lack controlled empirical evidence on whether enforcing negative equivalence partitions justifies the added test suite size and maintenance cost—because prior studies either bundle valid and invalid inputs together (`M02`, `M08`, `M16`, `M22`) or test post-hoc random mutations (`M03`, `M05`, `M14`). Resolving `GAP-C` provides an actionable, statistically validated rule for specification-based API test design.
 
 ---
@@ -110,25 +110,29 @@ To establish novelty around **`GAP-C`**, we align our RQ against the closest stu
 Every design decision below is structured specifically to isolate **`GAP-C`** without confounding factors from LLM randomness (`M08`, `M16`, `M22`), unequal test budgets (`M06`), or ambiguous specifications (`M11`, `M22`).
 
 ### 4.1. Statistical Hypotheses
+
 * **Null Hypothesis ($H_0$):** Adding invalid equivalence classes to deterministic EP yields no difference in requirement-based mutation score compared to `valid-only EP` across the 20 requirements:
-  $$H_0: \text{Median}\left(\text{MS}_{\text{Valid+Invalid}} - \text{MS}_{\text{ValidOnly}}\right) = 0$$
+
+$$H_0: \text{Median}(MS_{Valid+Invalid} - MS_{ValidOnly}) = 0$$
+
 * **Alternative Hypothesis ($H_1$):** Adding invalid equivalence classes to deterministic EP yields a statistically significant difference (expected increase) in requirement-based mutation score compared to `valid-only EP`:
-  $$H_1: \text{Median}\left(\text{MS}_{\text{Valid+Invalid}} - \text{MS}_{\text{ValidOnly}}\right) \neq 0$$
+
+$$H_1: \text{Median}(MS_{Valid+Invalid} - MS_{ValidOnly}) \neq 0$$
 
 ### 4.2. Controlled Experimental Factors (Isolating `GAP-C`)
 
 | Factor Role | Variable | Specification & Control Mechanism |
 | :--- | :--- | :--- |
-| **Independent Variable** | **Equivalence Class Scope** (`C` vs. `I`) | Two levels generated from the exact same partition rulebook (`dataset/20_requirements_ep_spec.json`):<br>• **Control (`C` — `Valid-only EP`):** 1 representative per valid equivalence class ($EC_{\text{valid}}$) only.<br>• **Treatment (`I` — `Valid + Invalid EP`):** Identical `Valid-only EP` test cases for seed $s$, augmented with 1 representative per invalid equivalence class ($EC_{\text{invalid}}$) using the **one-invalid-condition-per-test** rule. |
-| **Dependent Variables** | **1. Primary Outcome (`O`):** $\text{MS}_{\text{req}}$<br>**2. Efficiency Secondary Metric:** $\eta_{\text{mut}}$ | • $\text{MS}_{\text{req}}(r_i, c, s) = \frac{\text{KilledMutants}(r_i, c, s)}{\text{TotalValidMutants}(r_i)} \times 100\%$<br>• $\eta_{\text{mut}}(r_i, c, s) = \frac{\text{MS}_{\text{req}}(r_i, c, s)}{|\text{TestSuite}(r_i, c, s)|}$ (mutation score per test case, quantifying the cost-benefit trade-off of adding invalid partitions). |
-| **Controlled Constants** | Benchmark, Generator Logic, Seeds | • **Benchmark (`P`):** 20 **precise** (schema-aligned) functional requirements from **RESTestBench** (`github.com/casablancahotelsoftware/RESTestBench`, covering FastAPI, NestJS, and .NET services), stratified across `required`, `type/format`, `min/max` boundaries, `enum`, and inter-parameter rules.<br>• **Generator:** Pure deterministic Python script (`scripts/ep_generator.py`, `$0` LLM cost, zero prompt variance).<br>• **Random Seeds (`S`):** 5 identical seeds ($s \in \{1..5\}$) controlling only intra-class representative sampling so that `Valid-only EP` is a strict subset of `Valid + Invalid EP` on every seed. |
+| **Independent Variable** | **Equivalence Class Scope** (`C` vs. `I`) | Two levels generated from the exact same partition rulebook (`dataset/20_requirements_ep_spec.json`):<br>• **Control (`C` — `Valid-only EP`):** 1 representative per valid equivalence class ($EC_{valid}$) only.<br>• **Treatment (`I` — `Valid + Invalid EP`):** Identical `Valid-only EP` test cases for seed $s$, augmented with 1 representative per invalid equivalence class ($EC_{invalid}$) using the **one-invalid-condition-per-test** rule. |
+| **Dependent Variables** | **1. Primary Outcome (`O`):** $MS_{req}$<br>**2. Efficiency Secondary Metric:** $\eta_{mut}$ | • $MS_{req}(r_i, c, s) = \frac{KilledMutants(r_i, c, s)}{TotalValidMutants(r_i)} \times 100\%$<br>• $\eta_{mut}(r_i, c, s) = \frac{MS_{req}(r_i, c, s)}{|TestSuite(r_i, c, s)|}$ (mutation score per test case, quantifying the cost-benefit trade-off of adding invalid partitions). |
+| **Controlled Constants** | Benchmark, Generator Logic, Seeds | • **Benchmark (`P`):** 20 **precise** (schema-aligned) functional requirements from **RESTestBench** (`github.com/casablancahotelsoftware/RESTestBench`, covering FastAPI, NestJS, and .NET services), stratified across `required`, `type/format`, `min/max` boundaries, `enum`, and inter-parameter rules.<br>• **Generator:** Pure deterministic Python script (`scripts/ep_generator.py`, USD 0 LLM cost, zero prompt variance).<br>• **Random Seeds (`S`):** 5 identical seeds ($s \in \{1..5\}$) controlling only intra-class representative sampling so that `Valid-only EP` is a strict subset of `Valid + Invalid EP` on every seed. |
 
 ### 4.3. Execution & Statistical Analysis Protocol
-1. **Dual-Reviewed Partition Rulebook:** Two team members independently derive $EC_{\text{valid}}$ and $EC_{\text{invalid}}$ rules for all 20 requirements and resolve any discrepancies prior to test generation.
+1. **Dual-Reviewed Partition Rulebook:** Two team members independently derive $EC_{valid}$ and $EC_{invalid}$ rules for all 20 requirements and resolve any discrepancies prior to test generation.
 2. **Pre-Experiment Oracle Sanity Check:** Run both generated test suites on the **unmutated** RESTestBench services to confirm 100% `2xx` responses for `Valid-only EP` cases and 100% `4xx` validation rejections for added `Invalid` cases (`M02`, `M06`).
 3. **Paired Execution ($200$ Runs):** Execute all $20 \text{ requirements} \times 2 \text{ configurations} \times 5 \text{ seeds}$ against RESTestBench's requirement-based mutant harness.
 4. **Statistical & Qualitative Evaluation:**
-   * Compute the 5-seed mean $\text{MS}_{\text{req}}$ per requirement for `Valid-only EP` and `Valid + Invalid EP`.
+   * Compute the 5-seed mean $MS_{req}$ per requirement for `Valid-only EP` and `Valid + Invalid EP`.
    * Run a **two-sided paired Wilcoxon signed-rank test** ($\alpha = 0.05$) and compute **Cliff's $\delta$** effect size.
    * Perform a **mutant-level attribution analysis**: categorize mutants killed exclusively by `Valid + Invalid EP` vs. mutants killed by `Valid-only EP` vs. surviving mutants, directly explaining *which* requirement defects require invalid equivalence classes.
 
@@ -137,8 +141,8 @@ Every design decision below is structured specifically to isolate **`GAP-C`** wi
 ## 5. Feasibility, Threats to Validity & 4-Week Plan (Aligned to `GAP-C`)
 
 ### 5.1. Feasibility & Threats to Validity (Informed by `M01`–`M22`)
-* **Zero API Quota & Zero Token Cost:** Unlike commercial API studies (`M02`, `M06`, `M20`) that were restricted to 1 run by daily request limits (e.g., 100 req/day) or paid LLM budgets (`M08`, `M16`, `M22`), RESTestBench runs locally in Docker with `$0` API cost, making 5-seed paired repetitions fully feasible.
-* **Internal Validity — Confounding Suite Size:** Because `Valid + Invalid EP` inherently contains more test cases than `Valid-only EP`, we report both raw $\text{MS}_{\text{req}}$ and normalized efficiency ($\text{MS}_{\text{req}} / |\text{TestSuite}|$) to separate the effect of *invalid partition semantics* from sheer *test count*.
+* **Zero API Quota & Zero Token Cost:** Unlike commercial API studies (`M02`, `M06`, `M20`) that were restricted to 1 run by daily request limits (e.g., 100 req/day) or paid LLM budgets (`M08`, `M16`, `M22`), RESTestBench runs locally in Docker with USD 0 API cost, making 5-seed paired repetitions fully feasible.
+* **Internal Validity — Confounding Suite Size:** Because `Valid + Invalid EP` inherently contains more test cases than `Valid-only EP`, we report both raw $MS_{req}$ and normalized efficiency ($MS_{req} / |TestSuite|$) to separate the effect of *invalid partition semantics* from sheer *test count*.
 * **Internal Validity — Specification Ambiguity (`M11`, `M22`):** Selecting RESTestBench's **precise** requirement variant and enforcing a dual-reviewed partition rulebook prevents subjective interpretation of invalid input boundaries.
 * **Statistical Conclusion Validity:** With $N = 20$ paired requirements, the Wilcoxon signed-rank test provides $\ge 80\%$ statistical power for large effect sizes ($d_z \ge 0.8$, requiring $N \approx 15\text{--}16$). A 3–5 requirement pilot in Week 1 will verify runtime stability and preliminary effect magnitude.
 
@@ -146,7 +150,7 @@ Every design decision below is structured specifically to isolate **`GAP-C`** wi
 
 | Timeline | Key Activities (Focused on Closing `GAP-C`) | Concrete Deliverables |
 | :--- | :--- | :--- |
-| **Week 1** | Deploy RESTestBench Docker services; run a **3–5 requirement pilot** on FastAPI; finalize 20 *precise* requirements and dual-reviewed $EC_{\text{valid}} / EC_{\text{invalid}}$ partition rules. | `dataset/20_requirements_ep_spec.json` & pilot execution log. |
+| **Week 1** | Deploy RESTestBench Docker services; run a **3–5 requirement pilot** on FastAPI; finalize 20 *precise* requirements and dual-reviewed $EC_{valid} / EC_{invalid}$ partition rules. | `dataset/20_requirements_ep_spec.json` & pilot execution log. |
 | **Week 2** | Implement deterministic `scripts/ep_generator.py` supporting paired `Valid-only EP` and `Valid + Invalid EP` generation across seeds $1..5$; pass 100% unmutated SUT sanity check (`2xx`/`4xx`). | `scripts/ep_generator.py` & verified test suites. |
 | **Week 3** | Execute the controlled paired experiment ($20 \text{ requirements} \times 2 \text{ configurations} \times 5 \text{ seeds} = 200 \text{ runs}$); log per-mutant kill matrices for both configurations. | `results/summary.csv` & per-mutant kill matrix logs. |
-| **Week 4** | Run Wilcoxon signed-rank test, Cliff's $\delta$, and efficiency ($\eta_{\text{mut}}$) analysis; classify mutants killed uniquely by invalid equivalence classes; finalize report and slides. | `results/full_analysis.ipynb`, `paper/main.tex`, `presentation/slides_final.pdf`. |
+| **Week 4** | Run Wilcoxon signed-rank test, Cliff's $\delta$, and efficiency ($\eta_{mut}$) analysis; classify mutants killed uniquely by invalid equivalence classes; finalize report and slides. | `results/full_analysis.ipynb`, `paper/main.tex`, `presentation/slides_final.pdf`. |
