@@ -116,12 +116,9 @@ Four course quality criteria: **Q1** clear experimental design, **Q2** dataset &
 
 ---
 
-## 5. Research Gap Notes (Linked to `rq-check.md` — RBL-2)
+## 5. Research Gap Notes (Linked to `gap.md` — RBL-2)
 
 * **All `4/4` `INCLUDE` studies (`R020`, `R094`, `R126`, `R194`) match only `2/4` PICO elements (`P I`)**:
   * **Missing `C` (GAP-C):** None conducts a controlled ablation comparing *full Equivalence Partitioning (valid + invalid classes)* against a *valid-only EP* baseline on the same specifications and script.
   * **Missing `O` (GAP-M / GAP-O):** None evaluates **requirement-based mutation score** — all four measure real fault/failure counts, code coverage, or OpenAPI specification coverage.
-* **Strongest recent 12-month candidate studies (2025–2026, compared in `rq-check.md`):**
-  * `R119` (`arXiv:2604.25862`, accepted EASE 2026): *RESTestBench* — matches `P O`, evaluates LLM test generation rather than deterministic EP.
-  * `R100` (ACM TOSEM 2026, `10.1145/3861082`): *HttpMutator* — measures HTTP-response mutation score rather than requirement-based mutants; does not isolate valid-only vs valid+invalid EP.
-  * `R141` (ACM FSE 2025, `10.1145/3728964`): *EmRest* — ablates *Exceptional Testing* within a PICT + 4xx/5xx error-feedback pipeline, measuring coverage and HTTP 5xx bugs rather than requirement-based mutation score.
+* See `gap.md` for full per-paper P/I/C/O comparison, verbatim limitation quotes, and feasibility notes.

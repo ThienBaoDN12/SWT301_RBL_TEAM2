@@ -146,7 +146,7 @@
 
 ---
 
-## 7. Supplemental Searches for RBL-2 (RQ Validation & GAP) → `rq-check.md`
+## 7. Supplemental Searches for RBL-2 (RQ Validation & GAP) → `gap.md`
 
 ### 7.1. Strongest Recent Studies in the Last 12 Months (2025–2026) — Step 2, Job 4
 - **Date:** `2026-12-14` (combining forward-citation data queried from Semantic Scholar on `2026-12-11`).
@@ -155,7 +155,7 @@
   2. **Supplemental academic web verification (2026-12-14):**
      - Query 1: `"RESTestBench" REST API benchmark arXiv 2026` → confirmed `R119` (`arXiv:2604.25862`, accepted EASE 2026) and repository `https://github.com/casablancahotelsoftware/RESTestBench`.
      - Query 2: `"Black-Box Mutation Testing of Web APIs" TOSEM 2026 Xu Martin-Lopez` → confirmed `R100` (ACM TOSEM 2026, `10.1145/3861082`) and `HttpMutator`.
-- **4 strongest 2025–2026 papers selected for comparison in `rq-check.md`:**
+- **4 strongest 2025–2026 papers identified in the sweep (`R126` included in `gap.md`; `R119`, `R100`, `R141` tracked for team-level synthesis):**
   - `R126` (Ma et al., PACMPL / OOPSLA 2026, `10.1145/3798219`) — *APIDiffer* (individual `INCLUDE`; top venue OOPSLA 2026, specification-guided valid + invalid input generation).
   - `R119` (Kogler et al., `arXiv:2604.25862`, accepted EASE 2026) — *RESTestBench* (excluded in SLR by `IC-T` preprint, but directly defines the RESTestBench benchmark and requirement-based mutation score in our RQ).
   - `R100` (Xu et al., ACM TOSEM 2026, `10.1145/3861082`) — *Black-Box Mutation Testing of Web APIs (HttpMutator)* (top venue TOSEM 2026; closest work on black-box mutation testing for Web APIs).
@@ -166,4 +166,4 @@
 - **Date:** `2026-12-14`
 - **Verbatim query:** `"equivalence partitioning" "REST API" ("negative result" OR "did not improve" OR "no improvement" OR "mutation score")`
 - **Source:** General academic web search.
-- **Outcome:** No published study was found reporting a negative result that adding invalid equivalence classes to EP fails to improve requirement-based mutation score on REST APIs. The closest negative evidence pertains only to combinatorial $t$-wise interaction depth (beyond 1-wise) yielding diminishing mutation-score returns once core input partitions are covered. Logged in `rq-check.md` Section 2.
+- **Outcome:** No published study was found reporting a negative result that adding invalid equivalence classes to EP fails to improve requirement-based mutation score on REST APIs. The closest negative evidence pertains only to combinatorial $t$-wise interaction depth (beyond 1-wise) yielding diminishing mutation-score returns once core input partitions are covered. Logged in `gap.md` Section 2.
